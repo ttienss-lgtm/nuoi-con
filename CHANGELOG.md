@@ -1,5 +1,8 @@
 # Nhật ký thay đổi
 
+## 2.4.1 – 22/12/2026
+- Nút ChatGPT đọc thẳng skill gốc `skills/nuoi-con/SKILL.md` và tự mở skill con, thay cho bản rút gọn `cau-lenh.txt`. Đã thử: mở đúng skill Ăn uống, trích đúng dòng thai đạp ít.
+
 ## 2.4.0 – 22/12/2026
 - Thêm nút mở trợ lý trong ChatGPT với câu lệnh viết sẵn, không cần tải tệp. Đã thử: đọc được cả hai tệp, lấy đúng thẻ tuần 2 và ngưỡng 37,5°C cho bé dưới 28 ngày.
 
