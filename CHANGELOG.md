@@ -1,7 +1,7 @@
 # Nhật ký thay đổi
 
 ## 2.3.0 – 22/12/2026
-- Thêm trang web một link (`docs/`): tải tệp, chọn ngày sinh hoặc ngày dự sinh, chép câu mở đầu viết sẵn, mở AI. Không lưu dữ liệu người dùng.
+- Thêm mã trang web một link (`docs/`, chưa bật): tải tệp, chọn ngày sinh hoặc ngày dự sinh, chép câu mở đầu viết sẵn, mở AI. Không lưu dữ liệu người dùng.
 
 ## 2.2.1 – 22/12/2026
 - Trang đầu viết lại: 3 bước dùng ngay, cách tạo góc riêng lâu dài, câu thử để biết đã chạy đúng, bảng khi vướng.

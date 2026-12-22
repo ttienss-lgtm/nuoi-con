@@ -6,10 +6,6 @@ Bộ skill nuôi dạy con cho cha mẹ Việt, từ lúc mang thai đến 18 tu
 
 > **Đọc trước:** đây là tài liệu tham khảo, chưa được bác sĩ thẩm định, không thay bác sĩ. Đang mang thai mà ra máu, ra nước, đau bụng dữ dội, đau đầu mờ mắt, hoặc thai đạp ít đi thì đi viện ngay. Bé dưới 3 tháng sốt từ 38°C (dưới 28 ngày: từ 37,5°C), khó thở, tím tái, co giật, lơ mơ hoặc bỏ bú thì đi viện ngay hoặc gọi **115**, đừng chờ hỏi AI.
 
-### 👉 [Mở trang hướng dẫn: ttienss-lgtm.github.io/nuoi-con](https://ttienss-lgtm.github.io/nuoi-con/)
-
-Trang này có nút tải tệp và viết sẵn câu để bạn chép. Dễ nhất nếu dùng điện thoại.
-
 ## Dùng ngay, 3 bước (ChatGPT, Gemini, Claude...)
 
 **Bước 1.** Bấm để tải: **[⬇ nuoi-con.docx](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/nuoi-con.docx)** (tải được trên cả điện thoại)
