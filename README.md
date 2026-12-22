@@ -6,6 +6,10 @@ Bộ skill nuôi dạy con cho cha mẹ Việt, từ lúc mang thai đến 18 tu
 
 > **Đọc trước:** đây là tài liệu tham khảo, chưa được bác sĩ thẩm định, không thay bác sĩ. Đang mang thai mà ra máu, ra nước, đau bụng dữ dội, đau đầu mờ mắt, hoặc thai đạp ít đi thì đi viện ngay. Bé dưới 3 tháng sốt từ 38°C (dưới 28 ngày: từ 37,5°C), khó thở, tím tái, co giật, lơ mơ hoặc bỏ bú thì đi viện ngay hoặc gọi **115**, đừng chờ hỏi AI.
 
+### 👉 [Mở trang hướng dẫn: ttienss-lgtm.github.io/nuoi-con](https://ttienss-lgtm.github.io/nuoi-con/)
+
+Trang này có nút tải tệp và viết sẵn câu để bạn chép. Dễ nhất nếu dùng điện thoại.
+
 ## Dùng ngay, 3 bước (ChatGPT, Gemini, Claude...)
 
 **Bước 1.** Bấm để tải: **[⬇ nuoi-con.docx](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/nuoi-con.docx)** (tải được trên cả điện thoại)
@@ -26,7 +30,7 @@ Sau đó hỏi như bình thường: "Bé khóc hoài buổi tối", "Vợ mình
 
 Làm một lần, sau này mở ra hỏi luôn, khỏi đính kèm lại.
 
-1. Tạo một **dự án (Project)** trong ChatGPT hoặc Claude, hoặc một **Gem** trong Gemini. Đặt tên "Nuôi con".
+1. Tạo một **dự án (Project)** trong ChatGPT hoặc Claude, đặt tên "Nuôi con". Gemini đang chuyển từ Gem sang **Skills**, tên và chỗ bấm có thể khác; chưa thấy thì cứ dùng lại đúng cuộc trò chuyện cũ.
 2. Thêm tệp `nuoi-con.docx` vào phần tệp của dự án.
 3. Mở **[cau-lenh.txt](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/cau-lenh.txt)**, chép hết, dán vào phần **hướng dẫn (instructions)**. Câu lệnh này giữ danh sách phải đi viện luôn ở trước mặt AI.
 4. Nhắn "cho mình mẫu hồ sơ bé", điền rồi lưu vào dự án.
