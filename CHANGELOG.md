@@ -1,5 +1,9 @@
 # Nhật ký thay đổi
 
+## 2.2.1 – 22/12/2026
+- Trang đầu viết lại: 3 bước dùng ngay, cách tạo góc riêng lâu dài, câu thử để biết đã chạy đúng, bảng khi vướng.
+- Thêm `tai-ve/nuoi-con.docx`, bấm là tải được trên điện thoại.
+
 ## 2.2.0 – 22/12/2026
 - Thêm skill con `nuoi-con-thai-ky`: 10 thẻ từ lúc chuẩn bị có thai tới khi sinh, lịch khám và tiêm, ăn uống, thuốc, tình huống, giỏ đồ và chuyển dạ, việc của chồng, quyền lợi ở Việt Nam.
 - Thêm dấu hiệu nguy hiểm khi mang thai vào danh sách phải đi viện.

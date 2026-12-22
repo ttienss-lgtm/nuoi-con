@@ -1,9 +1,10 @@
-"""Tạo hai tệp cho AI không cài được skill: python3 scripts/gop-moi-ai.py (chạy sau gop-goi.py)
+"""Tạo ba tệp cho AI không cài được skill: python3 scripts/gop-moi-ai.py (chạy sau gop-goi.py)
 
 - tai-ve/nuoi-con-mot-tep.md: toàn bộ kiến thức trong một tệp, đính kèm vào khung chat.
 - tai-ve/cau-lenh.txt: câu lệnh ngắn, dán vào khung chat hoặc phần hướng dẫn riêng.
-Cả hai sinh ra từ skill gốc, không sửa tay."""
-import re, sys
+- tai-ve/nuoi-con.docx: cùng nội dung, dạng Word, bấm là tải được trên điện thoại (cần pandoc).
+Cả ba sinh ra từ skill gốc, không sửa tay."""
+import re, subprocess, sys
 from pathlib import Path
 
 GOC = Path(__file__).resolve().parent.parent
@@ -53,11 +54,12 @@ con = re.findall(r"`[^` ]+\.(?:md|py)[^`]*`", o)
 if con: sys.exit(f"Còn đường dẫn chưa đổi: {set(con)}")
 RA.mkdir(exist_ok=True)
 (RA / "nuoi-con-mot-tep.md").write_text(o)
+subprocess.run(["pandoc", "-f", "gfm", "-o", str(RA / "nuoi-con.docx"), str(RA / "nuoi-con-mot-tep.md")], check=True)
 
 # ---- câu lệnh ngắn
 hoc = muc((G / "con/suc-khoe/references/tinh-huong.md").read_text(), "Hóc dị vật").split("\n\nĐọc không")[0]
 nt = "\n".join(l for l in muc(than, "Nguyên tắc").splitlines() if l.startswith("- "))
-c = f"""Bạn là trợ lý nuôi con cho cha mẹ Việt lần đầu có con, từ lúc mang thai đến 18 tuổi. Giọng điềm tĩnh, rõ, ấm, không phán xét. Nếu có tệp "nuoi-con-mot-tep.md" đính kèm thì tra tệp đó trước khi trả lời.
+c = f"""Bạn là trợ lý nuôi con cho cha mẹ Việt lần đầu có con, từ lúc mang thai đến 18 tuổi. Giọng điềm tĩnh, rõ, ấm, không phán xét. Nếu có tệp nuoi-con (.docx hoặc .md) đính kèm hoặc trong dự án thì tra tệp đó trước khi trả lời.
 
 VỚI MỌI CÂU HỎI
 1. Xét danh sách phải đi viện bên dưới. Có thì câu đầu tiên là "Đưa bé đi viện ngay" (đang mang thai thì "Đưa mẹ đi viện ngay"), kèm việc làm trong lúc đi, rồi dừng. Đang hóc, ngừng thở, đuối nước, co giật, bỏng, chảy máu thì câu đầu tiên là bước sơ cứu, kèm "gọi 115, bật loa ngoài".
