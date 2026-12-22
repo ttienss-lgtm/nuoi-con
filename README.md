@@ -6,7 +6,21 @@ Bộ skill nuôi dạy con cho cha mẹ Việt, từ lúc mang thai đến 18 tu
 
 > **Đọc trước:** đây là tài liệu tham khảo, chưa được bác sĩ thẩm định, không thay bác sĩ. Đang mang thai mà ra máu, ra nước, đau bụng dữ dội, đau đầu mờ mắt, hoặc thai đạp ít đi thì đi viện ngay. Bé dưới 3 tháng sốt từ 38°C (dưới 28 ngày: từ 37,5°C), khó thở, tím tái, co giật, lơ mơ hoặc bỏ bú thì đi viện ngay hoặc gọi **115**, đừng chờ hỏi AI.
 
-## Dùng ngay, 3 bước (ChatGPT, Gemini, Claude...)
+## Dễ nhất: bấm một nút (ChatGPT)
+
+### 👉 [Mở trợ lý Nuôi con trong ChatGPT](https://chatgpt.com/?q=M%E1%BB%9F%20v%C3%A0%20%C4%91%E1%BB%8Dc%20h%E1%BA%BFt%20https%3A%2F%2Fraw.githubusercontent.com%2Fttienss-lgtm%2Fnuoi-con%2Fmain%2Ftai-ve%2Fcau-lenh.txt%20r%E1%BB%93i%20l%C3%A0m%20tr%E1%BB%A3%20l%C3%BD%20nu%C3%B4i%20con%20cho%20m%C3%ACnh%2C%20%C4%91%C3%BAng%20theo%20n%E1%BB%99i%20dung%20%C4%91%C3%B3.%20C%E1%BA%A7n%20th%E1%BA%BB%20theo%20tu%E1%BA%A7n%20tu%E1%BB%95i%2C%20tu%E1%BA%A7n%20thai%20ho%E1%BA%B7c%20ngu%E1%BB%93n%20th%C3%AC%20%C4%91%E1%BB%8Dc%20th%C3%AAm%20https%3A%2F%2Fraw.githubusercontent.com%2Fttienss-lgtm%2Fnuoi-con%2Fmain%2Ftai-ve%2Fnuoi-con-mot-tep.md.%20Kh%C3%B4ng%20m%E1%BB%9F%20%C4%91%C6%B0%E1%BB%A3c%20link%20th%C3%AC%20b%C3%A1o%20m%C3%ACnh%2C%20%C4%91%E1%BB%ABng%20tr%E1%BA%A3%20l%E1%BB%9Di%20b%E1%BA%B1ng%20ki%E1%BA%BFn%20th%E1%BB%A9c%20chung.%20%C4%90%E1%BB%8Dc%20xong%2C%20h%E1%BB%8Fi%20m%C3%ACnh%20ng%C3%A0y%20sinh%20c%E1%BB%A7a%20b%C3%A9%20ho%E1%BA%B7c%20ng%C3%A0y%20d%E1%BB%B1%20sinh.)
+
+Câu lệnh đã viết sẵn. Bạn chỉ bấm **gửi**, rồi trả lời ngày sinh của bé hoặc ngày dự sinh. Không phải tải hay cài gì.
+
+Bấm nút mà ô chat trống thì chép câu này dán vào:
+
+```
+Mở và đọc hết https://raw.githubusercontent.com/ttienss-lgtm/nuoi-con/main/tai-ve/cau-lenh.txt rồi làm trợ lý nuôi con cho mình, đúng theo nội dung đó. Cần thẻ theo tuần tuổi, tuần thai hoặc nguồn thì đọc thêm https://raw.githubusercontent.com/ttienss-lgtm/nuoi-con/main/tai-ve/nuoi-con-mot-tep.md. Không mở được link thì báo mình, đừng trả lời bằng kiến thức chung. Đọc xong, hỏi mình ngày sinh của bé hoặc ngày dự sinh.
+```
+
+Nếu ChatGPT báo không mở được link, dùng cách đính kèm tệp ở dưới. **Gemini chặn link này**, nên dùng Gemini thì đính kèm tệp.
+
+## Cách đính kèm tệp, 3 bước (ChatGPT, Gemini, Claude...)
 
 **Bước 1.** Bấm để tải: **[⬇ nuoi-con.docx](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/nuoi-con.docx)** (tải được trên cả điện thoại)
 

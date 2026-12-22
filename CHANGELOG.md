@@ -1,5 +1,8 @@
 # Nhật ký thay đổi
 
+## 2.4.0 – 22/12/2026
+- Thêm nút mở trợ lý trong ChatGPT với câu lệnh viết sẵn, không cần tải tệp. Đã thử: đọc được cả hai tệp, lấy đúng thẻ tuần 2 và ngưỡng 37,5°C cho bé dưới 28 ngày.
+
 ## 2.3.0 – 22/12/2026
 - Thêm mã trang web một link (`docs/`, chưa bật): tải tệp, chọn ngày sinh hoặc ngày dự sinh, chép câu mở đầu viết sẵn, mở AI. Không lưu dữ liệu người dùng.
 
