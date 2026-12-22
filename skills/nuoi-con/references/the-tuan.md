@@ -26,7 +26,7 @@ Không dùng lịch "tuần khủng hoảng" (Wonder Weeks): nghiên cứu lặp
 
 ## Tuần 2 (bé 7–13 ngày tuổi)
 - **Bé tuần này:** bắt đầu mở mắt nhìn lâu hơn, có lúc bú liên tục nhiều giờ.
-- **Ba việc chính:** kiểm tra đã về lại cân lúc sinh; giữ rốn khô, thoáng; mẹ ngủ một khối 4 giờ mỗi ngày.
+- **Ba việc chính:** kiểm tra đã về lại cân lúc sinh; giữ rốn khô, thoáng; mẹ ngủ bù ngay sau cữ bú, cha lo hết phần còn lại. Bé bú mẹ thì không bỏ cữ để mẹ ngủ dài.
 - **Việc của cha:** nhận một ca đêm cố định.
 - **Trò chơi:** mặt cha cách mặt bé 20–30 cm, nói chậm, dừng chờ.
 - **Đi khám khi:** hết tuần chưa về cân lúc sinh; rốn đỏ lan, hôi, chảy mủ; mẹ đau vú kèm sốt.

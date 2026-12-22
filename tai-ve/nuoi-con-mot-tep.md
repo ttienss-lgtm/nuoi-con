@@ -193,7 +193,7 @@ Không dùng lịch "tuần khủng hoảng" (Wonder Weeks): nghiên cứu lặp
 
 ## Tuần 2 (bé 7–13 ngày tuổi)
 - **Bé tuần này:** bắt đầu mở mắt nhìn lâu hơn, có lúc bú liên tục nhiều giờ.
-- **Ba việc chính:** kiểm tra đã về lại cân lúc sinh; giữ rốn khô, thoáng; mẹ ngủ một khối 4 giờ mỗi ngày.
+- **Ba việc chính:** kiểm tra đã về lại cân lúc sinh; giữ rốn khô, thoáng; mẹ ngủ bù ngay sau cữ bú, cha lo hết phần còn lại. Bé bú mẹ thì không bỏ cữ để mẹ ngủ dài.
 - **Việc của cha:** nhận một ca đêm cố định.
 - **Trò chơi:** mặt cha cách mặt bé 20–30 cm, nói chậm, dừng chờ.
 - **Đi khám khi:** hết tuần chưa về cân lúc sinh; rốn đỏ lan, hôi, chảy mủ; mẹ đau vú kèm sốt.
@@ -1761,7 +1761,7 @@ Gắn bó với con: da kề da trên ngực 20–30 phút mỗi ngày, một vi
 | 1:00–6:00 | Ngủ khối hai | Trực |
 | 6:00–8:00 | Tã, ợ hơi, bữa sáng | Ngủ thêm |
 
-Mục tiêu: mỗi người có **một khối ngủ 4–5 giờ liền**. Cha đi làm lại thì nhận ca tối sớm và cuối tuần. Bú mẹ hoàn toàn thì cha đưa bé tới, ợ hơi, thay tã rồi ru, để mẹ ngủ lại ngay.
+Mục tiêu: mỗi người có **một khối ngủ dài nhất có thể**. Bé bú mẹ trong những tuần đầu thì không bỏ cữ để kéo dài khối ngủ của mẹ. Cha đi làm lại thì nhận ca tối sớm và cuối tuần. Bú mẹ hoàn toàn thì cha đưa bé tới, ợ hơi, thay tã rồi ru, để mẹ ngủ lại ngay.
 
 ## Chăm vợ sau sinh
 Hồi phục mất nhiều tuần, sinh mổ là phẫu thuật bụng lớn. Vợ cần: ăn đủ, uống nhiều nước, ngủ, giảm đau theo bác sĩ, không bê nặng, đi lại nhẹ sớm, tắm gội bình thường bằng nước ấm.

@@ -29,7 +29,7 @@ Gắn bó với con: da kề da trên ngực 20–30 phút mỗi ngày, một vi
 | 1:00–6:00 | Ngủ khối hai | Trực |
 | 6:00–8:00 | Tã, ợ hơi, bữa sáng | Ngủ thêm |
 
-Mục tiêu: mỗi người có **một khối ngủ 4–5 giờ liền**. Cha đi làm lại thì nhận ca tối sớm và cuối tuần. Bú mẹ hoàn toàn thì cha đưa bé tới, ợ hơi, thay tã rồi ru, để mẹ ngủ lại ngay.
+Mục tiêu: mỗi người có **một khối ngủ dài nhất có thể**. Bé bú mẹ trong những tuần đầu thì không bỏ cữ để kéo dài khối ngủ của mẹ. Cha đi làm lại thì nhận ca tối sớm và cuối tuần. Bú mẹ hoàn toàn thì cha đưa bé tới, ợ hơi, thay tã rồi ru, để mẹ ngủ lại ngay.
 
 ## Chăm vợ sau sinh
 Hồi phục mất nhiều tuần, sinh mổ là phẫu thuật bụng lớn. Vợ cần: ăn đủ, uống nhiều nước, ngủ, giảm đau theo bác sĩ, không bê nặng, đi lại nhẹ sớm, tắm gội bình thường bằng nước ấm.

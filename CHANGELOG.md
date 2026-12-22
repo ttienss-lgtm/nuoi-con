@@ -1,5 +1,9 @@
 # Nhật ký thay đổi
 
+## 2.1.1 – 22/12/2026
+- Bỏ mục tiêu "mẹ ngủ liền 4 giờ" trong tuần đầu vì dễ làm bé bú mẹ bị bỏ cữ.
+- Đã thử bản một tệp trên Gemini và ChatGPT.
+
 ## 2.1.0 – 22/12/2026
 - Thêm `NGUON.md`: 86 nguồn có tác giả, năm, link, hạng tin cậy, tình trạng đọc; công khai phần chưa đủ nguồn. Mỗi mục trong skill gắn mã nguồn.
 - Sửa theo nguồn: bé dưới 1 tuổi có vết bầm, sưng, rách ở đầu là cấp cứu (trước ghi dưới 3 tháng); bỏng; nuốt pin (mật ong chỉ trên 12 tháng, không vì thế mà đi trễ); dấu hiệu nặng của tay chân miệng, tiêu chảy, vàng da; trữ sữa mẹ; tè dầm khám từ 5 tuổi.

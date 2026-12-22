@@ -22,7 +22,7 @@ Danh mục **[NGUON.md](NGUON.md)** ghi 86 nguồn kèm tác giả, tên tài li
 | ChatGPT, Gemini và AI khác đọc được tệp đính kèm | Tải **[nuoi-con-mot-tep.md](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/nuoi-con-mot-tep.md)**, đính kèm vào khung chat, nhắn "Làm theo tệp này", rồi hỏi |
 | AI không nhận tệp | Dán nội dung **[cau-lenh.txt](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/cau-lenh.txt)** vào đầu cuộc trò chuyện (bản này chỉ có quy tắc an toàn và cách trả lời) |
 
-Chỉ cài một bản trên Claude, đừng cài cả plugin lẫn tệp. Đã thử trên Claude và Gemini; chưa thử trên ChatGPT.
+Chỉ cài một bản trên Claude, đừng cài cả plugin lẫn tệp. Đã thử vài câu trên Claude, Gemini và ChatGPT ngày 22/12/2026. AI vẫn có thể trả lời sai, nên hãy mở link nguồn khi việc quan trọng.
 
 ## Cài trong 3 phút (ứng dụng Claude)
 
