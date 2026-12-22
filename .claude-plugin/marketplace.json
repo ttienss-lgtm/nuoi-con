@@ -1,0 +1,13 @@
+{
+  "name": "nuoi-con",
+  "owner": {
+    "name": "Tiên Tiến"
+  },
+  "plugins": [
+    {
+      "name": "nuoi-con",
+      "source": "./",
+      "description": "Bộ skill nuôi dạy con: 1 skill mẹ, 9 skill con, 41 thẻ tuổi"
+    }
+  ]
+}
