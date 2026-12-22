@@ -38,5 +38,13 @@ for sk in sorted((GOC / "skills").iterdir()):
 the = "".join((GOC / f"skills/nuoi-con/references/{f}.md").read_text() for f in ["the-tuan", "the-thang", "the-1-3-tuoi", "the-3-6-tuoi", "the-6-18-tuoi"])
 for d in ["Ba việc chính:**", "Việc của cha:**", "Trò chơi:**", "Đi khám khi:**"]:
     if the.count("- **" + d) != 41: loi.append(f"thẻ tuổi: '{d}' có {the.count('- **' + d)}, cần 41")
-print("\n".join(loi) or f"Đạt: {so} tệp, 41 thẻ, không lỗi")
+thai = (GOC / "skills/nuoi-con-thai-ky/references/the-thai-ky.md").read_text()
+for d in ["Con lúc này:**", "Ba việc chính:**", "Việc của cha:**", "Gắn kết:**", "Đi khám khi:**"]:
+    if thai.count("- **" + d) != 10: loi.append(f"thẻ thai kỳ: '{d}' có {thai.count('- **' + d)}, cần 10")
+nguon = (GOC / "skills/nuoi-con/references/nguon.md").read_text()
+if (GOC / "NGUON.md").read_text().split("\n", 1)[1] != nguon.split("\n", 1)[1]: loi.append("NGUON.md lệch với nguon.md của skill mẹ")
+ma = set(re.findall(r"^\| (N\d+) \|", nguon, re.M))
+for f in (GOC / "skills").rglob("*.md"):
+    for c in set(re.findall(r"\bN\d{2,3}\b", f.read_text())) - ma: loi.append(f"{f.relative_to(GOC)}: mã nguồn {c} không có trong danh mục")
+print("\n".join(loi) or f"Đạt: {so} tệp, 41 thẻ của bé, 10 thẻ thai kỳ, {len(ma)} nguồn, không lỗi")
 sys.exit(bool(loi))

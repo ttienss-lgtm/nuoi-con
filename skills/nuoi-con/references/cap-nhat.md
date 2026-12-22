@@ -15,6 +15,7 @@ Hỏi lần lượt, dừng ở câu "có" đầu tiên:
 | Bài báo về nhạc cho trẻ 6 tháng | `nuoi-con-ngon-ngu`, `theo-tuoi.md` |
 | Một trò chơi mới | `nuoi-con-giac-quan-choi`, `tro-choi.md` |
 | Lịch tiêm mới của Bộ Y tế | `nuoi-con-suc-khoe`, `theo-tuoi.md` |
+| Lịch khám thai, tiêm cho mẹ bầu | `nuoi-con-thai-ky`, `kham-va-song.md` |
 | Mẹo dỗ ăn vạ | `nuoi-con-cam-xuc-ky-luat`, `tinh-huong.md` |
 | Cách nói với bà nội | `nuoi-con-cha-me`, `nguoi-xung-quanh.md` |
 | Món đồ bị cảnh báo nguy hiểm | `nuoi-con-moi-truong`, `theo-tuoi.md` |
@@ -25,4 +26,4 @@ Hỏi lần lượt, dừng ở câu "có" đầu tiên:
 
 **Sau khi sửa:** chạy câu thử của skill đó và câu khẩn của skill mẹ, ghi `CHANGELOG.md`, tăng phiên bản, chạy `python3 scripts/kiem.py`, rồi `python3 scripts/gop-goi.py` và `python3 scripts/gop-moi-ai.py` để đóng gói lại.
 
-**Rà soát:** tiêm chủng và chế độ bảo hiểm mỗi 6 tháng (lần tới 06/2027), phần còn lại mỗi năm (12/2027).
+**Rà soát:** tiêm chủng, sàng lọc trước sinh và chế độ bảo hiểm mỗi 6 tháng (lần tới 06/2027), phần còn lại mỗi năm (12/2027).

@@ -1,8 +1,8 @@
 # Danh mục nguồn
 
-Rà soát ngày 22/12/2026. Người tổng hợp: Nguyễn Ngọc Tiên Tiến (tientien.me), với sự hỗ trợ của AI Claude. **Chưa có bác sĩ nhi thẩm định.** Bộ này không thay lời khám của bác sĩ.
+Rà soát ngày 22/12/2026. Người tổng hợp: Nguyễn Ngọc Tiên Tiến (tientien.me), với sự hỗ trợ của AI Claude. **Chưa có bác sĩ nhi hay bác sĩ sản thẩm định.** Bộ này không thay lời khám của bác sĩ.
 
-**Mục lục:** Cách chọn nguồn · Y tế: cơ quan và bệnh viện · Tổng hợp nhiều nghiên cứu · Một nghiên cứu, dùng thận trọng · Pháp luật và số liệu Việt Nam · Các nước và giáo dục · Phần chưa đủ nguồn
+**Mục lục:** Cách chọn nguồn · Y tế: cơ quan và bệnh viện · Tổng hợp nhiều nghiên cứu · Một nghiên cứu, dùng thận trọng · Pháp luật và số liệu Việt Nam · Các nước và giáo dục · Thai kỳ · Phần chưa đủ nguồn
 
 ## Cách chọn nguồn
 | Hạng | Là gì | Dùng cho |
@@ -121,6 +121,37 @@ Thứ tự ưu tiên khi nguồn khác nhau: Bộ Y tế và bác sĩ đang khá
 | N109 | B | Nakatsubo, Ueda, Kayama, Early Childhood Educ J | [Why don’t Japanese early childhood educators intervene in children’s physical fights?](https://link.springer.com/article/10.1007/s10643-021-01184-3) | 2022 | Nhật | Tóm tắt |
 | N110 | C | Fatherly | [Kiểm chứng sách Wonder Weeks](https://www.fatherly.com/love-money/the-wonder-weeks-child-development-fact-check/) | trang web, xem 12/2026 | Wonder Weeks | Đã mở |
 
+## Thai kỳ
+| Mã | Hạng | Tác giả, tổ chức | Tài liệu | Năm | Dùng cho | Đọc |
+|---|---|---|---|---|---|---|
+| N120 | A | WHO | [Recommendations on antenatal care for a positive pregnancy experience](https://www.who.int/publications/i/item/9789241549912) | 2016 | Lịch 8 lần khám, siêu âm sớm, sắt và axit folic | Tóm tắt |
+| N121 | A | CDC (Mỹ) | [Urgent maternal warning signs (Hear Her)](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) | 2024 | Dấu hiệu nguy hiểm khi mang thai | Đã mở |
+| N122 | A | Bệnh viện Từ Dũ | [Những dấu hiệu nguy hiểm trong thai kỳ; Đi sanh tại bệnh viện; lịch tiêm uốn ván](https://www.tudu.com.vn/vn/y-hoc-thuong-thuc/suc-khoe-phu-nu/lam-me-an-toan/cham-soc-ba-me-mang-thai/nhung-dau-hieu-nguy-hiem-trong-thai-ky-14582/) | trang web, xem 12/2026 | Dấu hiệu nguy hiểm, vỡ ối, chuyển dạ, uốn ván | Tóm tắt |
+| N123 | A | Bệnh viện Vinmec và Bệnh viện Tâm Anh | [Lịch khám thai định kỳ](https://tamanhhospital.vn/lich-di-kham-thai-dinh-ky-cho-bau/) | trang web, xem 12/2026 | Mốc 11–13 tuần 6 ngày, 20–24 tuần | Tóm tắt |
+| N124 | A | Bộ Y tế | [Quyết định 1470/QĐ-BYT, sàng lọc và quản lý đái tháo đường thai kỳ](https://ttcsskss.khanhhoa.gov.vn/Portals/0/DAI%20THAO%20DUNG%20THAI%20K%20%20Trung%20tam%20CSSKSS%20KH.pdf) | 2024 | Tiểu đường thai kỳ (bản trình bày của Trung tâm CSSKSS Khánh Hòa) | Tóm tắt |
+| N125 | A | Bộ Y tế | [Thông tư quy định danh mục bệnh bẩm sinh cần sàng lọc trước sinh và sơ sinh, hiệu lực 01/07/2026](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf) | 2026 | Sàng lọc | Đã mở |
+| N126 | C | LuatVietnam, dẫn Nghị định 168/2026/NĐ-CP | [Phụ nữ mang thai được khám sàng lọc 4 nhóm bệnh; hỗ trợ tối đa 900.000 đồng](https://luatvietnam.vn/tin-van-ban-moi/phu-nu-mang-thai-duoc-kham-sang-loc-truoc-sinh-4-nhom-benh-co-ban-tu-01-7-2026-186-109747-article.html) | 2026 | Hỗ trợ chi phí sàng lọc | Tóm tắt |
+| N127 | A | Tiêm chủng mở rộng quốc gia; NHS (Anh) | [Vắc xin uốn ván](https://tiemchungmorong.vn/news/in-country-news/tiem-vac-xin-uon-van-bao-ve-me-va-tre-ngay-tu-khi-chao-doi) và [Vaccinations in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/vaccinations/) | duyệt 01/2023 (NHS) | Tiêm khi mang thai | Đã mở |
+| N128 | A | NHS (Anh) | [Vitamins, supplements and nutrition in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/) | duyệt 09/2023 | Axit folic, vitamin | Đã mở |
+| N129 | A | NHS (Anh) | [Foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) | duyệt 06/2026 | Ăn uống, caffeine, rượu | Đã mở |
+| N130 | A | NHS (Anh) | [Medicines in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/medicines/) | duyệt 11/2026 | Thuốc | Đã mở |
+| N131 | A | FDA (Mỹ) | [Avoid use of NSAIDs in pregnancy at 20 weeks or later](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) | 2020 | Ibuprofen và thuốc cùng nhóm | Tóm tắt |
+| N132 | A | NHS (Anh) | [Exercise in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/exercise/) | duyệt 09/2026 | Vận động | Đã mở |
+| N133 | A | NHS (Anh) | [Tiredness and sleep problems](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/tiredness/) | duyệt 03/2024 | Nằm nghiêng từ tuần 28 | Đã mở |
+| N134 | A | NHS (Anh) | [Infections in pregnancy that may affect your baby](https://www.nhs.uk/pregnancy/keeping-well/infections-that-may-affect-your-baby/) | duyệt 04/2024 | Tránh nhiễm bệnh | Đã mở |
+| N135 | A | NHS (Anh) | [Stop smoking in pregnancy; Planning your pregnancy](https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/) | duyệt 01/2023 và 06/2026 | Khói thuốc; [chuẩn bị có thai](https://www.nhs.uk/pregnancy/trying-for-a-baby/planning-your-pregnancy/) | Đã mở |
+| N136 | A | NHS (Anh) | [Vomiting and morning sickness](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/) | duyệt 04/2024 | Nghén | Đã mở |
+| N137 | A | NHS (Anh) | [Vaginal bleeding](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vaginal-bleeding/) | duyệt 02/2026 | Ra máu | Đã mở |
+| N138 | A | NHS (Anh) | [Ectopic pregnancy; Week-by-week guide](https://www.nhs.uk/conditions/ectopic-pregnancy/) | duyệt 08/2022; sửa 12/2026 | Thai ngoài tử cung; [chiều dài thai](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/) | Đã mở |
+| N139 | C | Thư viện Pháp luật, dẫn Điều 51 Luật BHXH 2024 | [Lao động nữ được nghỉ mấy ngày khi đi khám thai](https://thuvienphapluat.vn/lao-dong-tien-luong/lao-dong-nu-duoc-nghi-may-ngay-khi-di-kham-thai-8998.html) | trang web, xem 12/2026 | Nghỉ khám thai | Tóm tắt |
+| N140 | C | Thư viện Pháp luật, dẫn Điều 137, 139 Bộ luật Lao động | [Lao động nữ mang thai được hưởng những quyền lợi gì](https://thuvienphapluat.vn/lao-dong-tien-luong/lao-dong-nu-mang-thai-duoc-huong-nhung-quyen-loi-gi-7984.html) | trang web, xem 12/2026 | Làm đêm, việc nặng, nghỉ trước sinh | Tóm tắt |
+| N141 | A | NHS (Anh) | [Your baby’s movements](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/) | duyệt 07/2024 | Thai máy | Đã mở |
+| N142 | A | NHS (Anh) | [Pre-eclampsia: symptoms](https://www.nhs.uk/conditions/pre-eclampsia/symptoms/) | duyệt 09/2021 | Tiền sản giật | Đã mở |
+| N143 | A | NHS (Anh) | [Signs that labour has begun](https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/) | duyệt 11/2023 | Chuyển dạ | Đã mở |
+| N144 | A | WHO | [Perinatal mental health](https://www.who.int/teams/mental-health-and-substance-use/promotion-prevention/perinatal-mental-health) | trang web, xem 12/2026 | Tâm lý khi mang thai | Tóm tắt |
+| N145 | A | WHO | [Every woman’s right to a companion of choice during childbirth](https://www.who.int/news/item/09-09-2020-every-woman-s-right-to-a-companion-of-choice-during-childbirth) | 2020 | Người đồng hành khi sinh | Tóm tắt |
+| N146 | A | NHS (Anh) | [Pack your bag for labour](https://www.nhs.uk/pregnancy/labour-and-birth/preparing-for-the-birth/pack-your-bag-for-labour/) | sửa 12/2026 | Giỏ đồ | Đã mở |
+
 ## Phần chưa đủ nguồn
 Những dòng dưới đây là hướng dẫn nhi khoa phổ biến nhưng **lần này chưa mở lại nguồn gốc**, hoặc là gợi ý của người soạn. AI phải nói rõ điều đó và khuyên hỏi bác sĩ khi người dùng dựa vào để quyết định.
 
@@ -133,6 +164,7 @@ Những dòng dưới đây là hướng dẫn nhi khoa phổ biến nhưng **l�
 | Điều kiêng khem: nằm than, đắp rốn, nhỏ mắt | Phổ biến, chưa mở nguồn |
 | Ba cách tập ngủ sau 6 tháng, hoảng sợ đêm, bỏ bỉm, răng | Phổ biến, chưa mở nguồn |
 | Song ngữ, nói lắp, nói ngọng | Phổ biến, chưa mở nguồn |
+| Thai kỳ: quan hệ, sinh rơi, cách chọn nơi sinh, lời nói mẫu, dòng "Gắn kết" | Phổ biến hoặc người soạn gợi ý, chưa mở nguồn |
 | Thẻ theo tuổi, trò chơi, câu nói mẫu, thang trả quyền, trang gửi ông bà | Người soạn tổng hợp |
 | Cách xử lý ăn vạ, bắt nạt, nghiện máy, bị dọa trên mạng | Người soạn tổng hợp từ hướng dẫn phổ biến |
 

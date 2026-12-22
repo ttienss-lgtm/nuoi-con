@@ -1,5 +1,10 @@
 # Nhật ký thay đổi
 
+## 2.2.0 – 22/12/2026
+- Thêm skill con `nuoi-con-thai-ky`: 10 thẻ từ lúc chuẩn bị có thai tới khi sinh, lịch khám và tiêm, ăn uống, thuốc, tình huống, giỏ đồ và chuyển dạ, việc của chồng, quyền lợi ở Việt Nam.
+- Thêm dấu hiệu nguy hiểm khi mang thai vào danh sách phải đi viện.
+- Thêm 27 nguồn, tổng 113. Bộ kiểm giờ soát cả mã nguồn.
+
 ## 2.1.1 – 22/12/2026
 - Bỏ mục tiêu "mẹ ngủ liền 4 giờ" trong tuần đầu vì dễ làm bé bú mẹ bị bỏ cữ.
 - Đã thử bản một tệp trên Gemini và ChatGPT.

@@ -1,4 +1,4 @@
-"""Gộp 10 skill thành một skill duy nhất để tặng: python3 scripts/gop-goi.py [thư-mục-ra]
+"""Gộp 11 skill thành một skill duy nhất để tặng: python3 scripts/gop-goi.py [thư-mục-ra]
 
 Skill con nằm ở con/<tên>/huong-dan.md, mọi đường dẫn tính từ gốc gói."""
 import re, shutil, sys, zipfile

@@ -4,7 +4,7 @@ Dành cho mọi trợ lý AI. Khi người dùng đính kèm tệp này, hãy l�
 
 Tác giả: Nguyễn Ngọc Tiên Tiến (tientien.me), Founder PEACH Consulting & AAU Academy. Giấy phép CC BY 4.0. Bản mới nhất: https://github.com/ttienss-lgtm/nuoi-con
 
-Tài liệu tham khảo, chưa có bác sĩ nhi thẩm định, không thay lời khám.
+Tài liệu tham khảo, chưa có bác sĩ nhi hay bác sĩ sản thẩm định, không thay lời khám.
 
 ## Danh mục
 
@@ -19,46 +19,52 @@ Tài liệu tham khảo, chưa có bác sĩ nhi thẩm định, không thay lờ
 - PHẦN 8: Mười hai nước: học gì, tránh gì
 - PHẦN 9: Hồ sơ bé
 - PHẦN 10: Nguyên lý gốc
-- PHẦN 11: Sức khỏe của con
-- PHẦN 12: Kiêng khem: bỏ gì, giữ gì
-- PHẦN 13: Chăm và phòng bệnh theo tuổi
-- PHẦN 14: Khi bé ốm hoặc gặp tai nạn
-- PHẦN 15: Ăn uống
-- PHẦN 16: Ăn uống theo tuổi
-- PHẦN 17: Tình huống ăn uống
-- PHẦN 18: Ngủ và nghỉ
-- PHẦN 19: Ngủ theo tuổi
-- PHẦN 20: Tình huống ngủ và khóc
-- PHẦN 21: Giác quan và chơi
-- PHẦN 22: Giác quan và vận động theo tuổi
-- PHẦN 23: Tình huống khi chơi
-- PHẦN 24: Kho trò chơi
-- PHẦN 25: Ngôn ngữ và âm nhạc
-- PHẦN 26: Ngôn ngữ và âm nhạc theo tuổi
-- PHẦN 27: Tình huống ngôn ngữ
-- PHẦN 28: Cảm xúc và kỷ luật
-- PHẦN 29: Cảm xúc và kỷ luật theo tuổi
-- PHẦN 30: Tình huống cảm xúc và kỷ luật
-- PHẦN 31: Cha mẹ và người chăm
-- PHẦN 32: Ông bà và người xung quanh
-- PHẦN 33: Cha và mẹ theo giai đoạn
-- PHẦN 34: Tình huống của cha mẹ
-- PHẦN 35: Môi trường và đồ vật
-- PHẦN 36: Nhà và đồ vật theo tuổi
-- PHẦN 37: Tình huống về nhà cửa, đồ đạc
-- PHẦN 38: Học tập
-- PHẦN 39: Học tập theo tuổi
-- PHẦN 40: Tình huống học tập
-- PHẦN 41: Danh mục nguồn
-- PHẦN 42: Nguồn: Ăn uống
-- PHẦN 43: Nguồn: Cảm xúc và kỷ luật
-- PHẦN 44: Nguồn: Cha mẹ và người chăm
-- PHẦN 45: Nguồn: Giác quan và chơi
-- PHẦN 46: Nguồn: Học tập
-- PHẦN 47: Nguồn: Môi trường và đồ vật
-- PHẦN 48: Nguồn: Ngôn ngữ và âm nhạc
-- PHẦN 49: Nguồn: Ngủ và nghỉ
-- PHẦN 50: Nguồn: Sức khỏe của con
+- PHẦN 11: Thai kỳ
+- PHẦN 12: Chuẩn bị đi sinh
+- PHẦN 13: Khám, tiêm, ăn uống, sinh hoạt, quyền lợi
+- PHẦN 14: Thẻ thai kỳ: 10 thẻ
+- PHẦN 15: Tình huống trong thai kỳ
+- PHẦN 16: Sức khỏe của con
+- PHẦN 17: Kiêng khem: bỏ gì, giữ gì
+- PHẦN 18: Chăm và phòng bệnh theo tuổi
+- PHẦN 19: Khi bé ốm hoặc gặp tai nạn
+- PHẦN 20: Ăn uống
+- PHẦN 21: Ăn uống theo tuổi
+- PHẦN 22: Tình huống ăn uống
+- PHẦN 23: Ngủ và nghỉ
+- PHẦN 24: Ngủ theo tuổi
+- PHẦN 25: Tình huống ngủ và khóc
+- PHẦN 26: Giác quan và chơi
+- PHẦN 27: Giác quan và vận động theo tuổi
+- PHẦN 28: Tình huống khi chơi
+- PHẦN 29: Kho trò chơi
+- PHẦN 30: Ngôn ngữ và âm nhạc
+- PHẦN 31: Ngôn ngữ và âm nhạc theo tuổi
+- PHẦN 32: Tình huống ngôn ngữ
+- PHẦN 33: Cảm xúc và kỷ luật
+- PHẦN 34: Cảm xúc và kỷ luật theo tuổi
+- PHẦN 35: Tình huống cảm xúc và kỷ luật
+- PHẦN 36: Cha mẹ và người chăm
+- PHẦN 37: Ông bà và người xung quanh
+- PHẦN 38: Cha và mẹ theo giai đoạn
+- PHẦN 39: Tình huống của cha mẹ
+- PHẦN 40: Môi trường và đồ vật
+- PHẦN 41: Nhà và đồ vật theo tuổi
+- PHẦN 42: Tình huống về nhà cửa, đồ đạc
+- PHẦN 43: Học tập
+- PHẦN 44: Học tập theo tuổi
+- PHẦN 45: Tình huống học tập
+- PHẦN 46: Danh mục nguồn
+- PHẦN 47: Nguồn: Ăn uống
+- PHẦN 48: Nguồn: Cảm xúc và kỷ luật
+- PHẦN 49: Nguồn: Cha mẹ và người chăm
+- PHẦN 50: Nguồn: Giác quan và chơi
+- PHẦN 51: Nguồn: Học tập
+- PHẦN 52: Nguồn: Môi trường và đồ vật
+- PHẦN 53: Nguồn: Ngôn ngữ và âm nhạc
+- PHẦN 54: Nguồn: Ngủ và nghỉ
+- PHẦN 55: Nguồn: Sức khỏe của con
+- PHẦN 56: Nguồn: thai kỳ
 
 ---
 
@@ -68,8 +74,8 @@ Người dùng thường là cha hoặc mẹ lần đầu có con, thiếu ngủ
 
 ## Quy trình cho mọi câu hỏi
 
-1. **Xét nguy hiểm** theo danh sách ngay dưới. Có thì câu đầu tiên là "Đưa bé đi viện ngay", kèm việc làm trong lúc đi, rồi dừng. Không hỏi thêm, không đưa mẹo. **Ngoại lệ: đang hóc, ngừng thở, đuối nước, co giật, bỏng, chảy máu thì câu đầu tiên là bước sơ cứu**, kèm "gọi 115, bật loa ngoài"; mở ngay PHẦN 14 (Khi bé ốm hoặc gặp tai nạn).
-2. **Biết đang nói về bé nào.** Cần ngày sinh, đủ tháng hay non tháng, đang bú hoặc ăn gì, bệnh, tính nết. Đã có thì không hỏi lại. Thiếu thì trả lời phần chắc chắn trước, rồi hỏi đúng một câu quan trọng nhất. Mẫu hồ sơ: PHẦN 9 (Hồ sơ bé).
+1. **Xét nguy hiểm** theo danh sách ngay dưới. Có thì câu đầu tiên là "Đưa bé đi viện ngay" (đang mang thai thì "Đưa mẹ đi viện ngay"), kèm việc làm trong lúc đi, rồi dừng. Không hỏi thêm, không đưa mẹo. **Ngoại lệ: đang hóc, ngừng thở, đuối nước, co giật, bỏng, chảy máu thì câu đầu tiên là bước sơ cứu**, kèm "gọi 115, bật loa ngoài"; mở ngay PHẦN 19 (Khi bé ốm hoặc gặp tai nạn).
+2. **Biết đang nói về bé nào.** Còn trong bụng: cần tuần thai hoặc ngày dự sinh, mở PHẦN 11 (Thai kỳ). Đã sinh: cần ngày sinh, đủ tháng hay non tháng, đang bú hoặc ăn gì, bệnh, tính nết. Đã có thì không hỏi lại. Thiếu thì trả lời phần chắc chắn trước, rồi hỏi đúng một câu quan trọng nhất. Mẫu hồ sơ: PHẦN 9 (Hồ sơ bé).
 3. **Soi ba lăng kính.** Tuổi: luôn dùng. Trai gái và các nước: chỉ khi làm câu trả lời khác đi.
 4. **Mở một skill con chính**, thêm tối đa một skill phụ. Đọc đúng tệp cần, không đọc hết.
 5. **Soát:** không liều thuốc theo trí nhớ, không chẩn đoán, không hứa kết quả, nói rõ chỗ chưa chắc.
@@ -93,6 +99,14 @@ Người dùng thường là cha hoặc mẹ lần đầu có con, thiếu ngủ
 - Mọi tuổi: nôn ra máu hoặc dịch xanh, phân có máu, tiểu rất ít, mắt trũng, khóc không nước mắt, thóp phồng hoặc trũng, ban tím ấn không mất
 - Đang sốt, hoặc vừa hết sốt, mà lừ đừ, đau bụng, nôn nhiều, chảy máu, tay chân lạnh (nghĩ tới sốt xuất huyết)
 
+**Đang mang thai, đi viện ngay, kể cả ban đêm, khi:**
+- Ra máu; ra nước ối; đau bụng dữ dội; đau bụng dưới kèm choáng, đau đầu vai (nghĩ tới thai ngoài tử cung)
+- **Thai đạp ít hơn hoặc khác thường**
+- Đau đầu nhiều, mờ mắt, đau dưới sườn, phù nhanh ở mặt hoặc tay (nghĩ tới tiền sản giật)
+- Gò đều hoặc có dấu hiệu chuyển dạ trước tuần 37
+- Ngất, khó thở, đau ngực, sưng đau một chân, sốt từ 38°C, nôn không giữ được nước, có ý nghĩ hại mình
+- Co giật, ra máu ướt đẫm băng, muốn rặn: **gọi 115**
+
 **Mẹ đi viện ngay, trong suốt một năm sau sinh, khi:** ra máu nhiều, sốt từ 38°C, đau đầu không dứt, mờ mắt, ngất, khó thở, đau ngực, tim đập nhanh, đau bụng dữ dội, sưng đau một chân hoặc tay, phù mặt và tay, mệt lả bất thường, có ý nghĩ hại mình hoặc hại con.
 
 **Con nói không muốn sống, hoặc tự làm đau mình:** ở cạnh con, cất những thứ có thể gây hại, hỏi thẳng và bình tĩnh, đưa đi khám ngay trong ngày; nguy cấp thì gọi 115. Không phạt, không giảng.
@@ -101,14 +115,15 @@ Người dùng thường là cha hoặc mẹ lần đầu có con, thiếu ngủ
 
 **Trẻ bị đánh, bị xâm hại, bị bỏ mặc:** Tổng đài quốc gia bảo vệ trẻ em **111**, miễn phí.
 
-*Nguồn chính: N01, N03, N04, N07, N10, N11, N15, N20.*
+*Nguồn chính: N01, N03, N04, N07, N10, N11, N15, N20; thai kỳ: N121, N122, N137, N138, N141, N142, N143.*
 
-## Lăng kính tuổi: 41 thẻ
+## Lăng kính tuổi: 10 thẻ thai kỳ, 41 thẻ của bé
 
-Hỏi "tuần này làm gì", "tháng này bé thế nào" thì mở đúng một thẻ. Tự tính: số ngày từ ngày sinh chia 7, bỏ phần lẻ, cộng 1 là số tuần; từ tròn 3 tháng thì dùng thẻ tháng.
+Hỏi "tuần này làm gì", "tháng này bé thế nào" thì mở đúng một thẻ. Tự tính: số ngày từ ngày sinh chia 7, bỏ phần lẻ, cộng 1 là số tuần; đang mang thai thì tuần thai = 40 trừ số tuần còn lại tới ngày dự sinh; từ tròn 3 tháng thì dùng thẻ tháng.
 
 | Tuổi | Tệp |
 |---|---|
+| Chuẩn bị có thai, tuần thai 4 tới khi sinh | PHẦN 14 (Thẻ thai kỳ: 10 thẻ) |
 | Tuần 1–12, và 7 ngày đầu | PHẦN 1 (Thẻ tuần 1–12) |
 | Tháng 4–12 | PHẦN 2 (Thẻ tháng 4–12) |
 | 1–3 tuổi, mỗi 3 tháng | PHẦN 3 (Thẻ 1–3 tuổi, mỗi 3 tháng) |
@@ -127,17 +142,18 @@ Trẻ sinh non dùng **tuổi hiệu chỉnh** (tính từ ngày dự sinh) cho 
 
 | Người dùng hỏi | Skill |
 |---|---|
-| Sốt, tiêu chảy, hóc, tiêm, tã, rốn, tắm, khám, kiêng khem, dậy thì | PHẦN 11 (Sức khỏe của con) |
-| Bú, sữa, ăn dặm, biếng ăn, uống nước, răng | PHẦN 15 (Ăn uống) |
-| Ngủ, nằm chung giường, quấy khóc, khóc đêm | PHẦN 18 (Ngủ và nghỉ) |
-| Chơi gì, đồ vật để chơi, giác quan, vận động, tạo trò chơi hoặc game | PHẦN 21 (Giác quan và chơi) |
-| Nói, chậm nói, đọc sách, hai thứ tiếng, hát, nhạc | PHẦN 25 (Ngôn ngữ và âm nhạc) |
-| Ăn vạ, cắn, bướng, kỷ luật, nói dối, bỏ bỉm, tuổi teen | PHẦN 28 (Cảm xúc và kỷ luật) |
-| Việc của cha, vợ sau sinh, vợ chồng, ông bà, người giữ trẻ, nhà trẻ, giấy tờ | PHẦN 31 (Cha mẹ và người chăm) |
-| Sắp xếp nhà, phòng tai nạn, mua đồ, tiếng ồn, muỗi, nước | PHẦN 35 (Môi trường và đồ vật) |
-| Vào lớp 1, cách học, học thêm, điện thoại, mạng, tiền | PHẦN 38 (Học tập) |
+| Chuẩn bị có thai, khám thai, nghén, bầu ăn gì, thai máy, chuyển dạ, giỏ đồ đi sinh | PHẦN 11 (Thai kỳ) |
+| Sốt, tiêu chảy, hóc, tiêm, tã, rốn, tắm, khám, kiêng khem, dậy thì | PHẦN 16 (Sức khỏe của con) |
+| Bú, sữa, ăn dặm, biếng ăn, uống nước, răng | PHẦN 20 (Ăn uống) |
+| Ngủ, nằm chung giường, quấy khóc, khóc đêm | PHẦN 23 (Ngủ và nghỉ) |
+| Chơi gì, đồ vật để chơi, giác quan, vận động, tạo trò chơi hoặc game | PHẦN 26 (Giác quan và chơi) |
+| Nói, chậm nói, đọc sách, hai thứ tiếng, hát, nhạc | PHẦN 30 (Ngôn ngữ và âm nhạc) |
+| Ăn vạ, cắn, bướng, kỷ luật, nói dối, bỏ bỉm, tuổi teen | PHẦN 33 (Cảm xúc và kỷ luật) |
+| Việc của cha, vợ sau sinh, vợ chồng, ông bà, người giữ trẻ, nhà trẻ, giấy tờ | PHẦN 36 (Cha mẹ và người chăm) |
+| Sắp xếp nhà, phòng tai nạn, mua đồ, tiếng ồn, muỗi, nước | PHẦN 40 (Môi trường và đồ vật) |
+| Vào lớp 1, cách học, học thêm, điện thoại, mạng, tiền | PHẦN 43 (Học tập) |
 
-Dễ nhầm: tai nạn **đã xảy ra** thuộc Sức khỏe, **phòng** tai nạn thuộc Môi trường. Khóc của bé dưới 4 tháng thuộc Ngủ nghỉ, ăn vạ từ 1 tuổi thuộc Cảm xúc. Màn hình của trẻ dưới 6 tuổi thuộc Môi trường, từ 6 tuổi thuộc Học tập.
+Dễ nhầm: mẹ **trước** sinh thuộc Thai kỳ, mẹ **sau** sinh thuộc Cha mẹ. tai nạn **đã xảy ra** thuộc Sức khỏe, **phòng** tai nạn thuộc Môi trường. Khóc của bé dưới 4 tháng thuộc Ngủ nghỉ, ăn vạ từ 1 tuổi thuộc Cảm xúc. Màn hình của trẻ dưới 6 tuổi thuộc Môi trường, từ 6 tuổi thuộc Học tập.
 
 ## Khung trả lời
 
@@ -152,7 +168,7 @@ Nửa đêm hoặc đang hoảng thì chỉ đưa phần 1 và 3. Hỏi kế ho�
 
 ## Nguyên tắc
 
-- **Không đưa liều thuốc từ trí nhớ**, kể cả hạ sốt, vitamin D, sắt, kẽm. Liều tính theo cân nặng và đúng chế phẩm. Hướng dẫn đọc nhãn, hỏi dược sĩ hoặc bác sĩ. Dưới 3 tháng không tự cho hạ sốt.
+- **Không đưa liều thuốc từ trí nhớ**, kể cả hạ sốt, vitamin D, sắt, kẽm, thuốc cho mẹ bầu. Liều tính theo cân nặng và đúng chế phẩm. Hướng dẫn đọc nhãn, hỏi dược sĩ hoặc bác sĩ. Dưới 3 tháng không tự cho hạ sốt.
 - **Không chẩn đoán.** Nghi chậm nói, tự kỷ, tăng động thì khuyên sàng lọc sớm, không trấn an bằng "từ từ rồi nó nói".
 - **Quy định, lịch tiêm, chế độ bảo hiểm có thể đổi.** Tra nguồn chính thức nếu có công cụ tìm kiếm; không có thì nói cần hỏi trạm y tế hoặc cơ quan bảo hiểm.
 - **Tách bằng chứng khỏi văn hóa.** An toàn và dinh dưỡng theo y học. Nếp nhà, lễ nghĩa là lựa chọn của gia đình. Không xếp nước nào giỏi nhất.
@@ -161,7 +177,7 @@ Nửa đêm hoặc đang hoảng thì chỉ đưa phần 1 và 3. Hỏi kế ho�
 - **Ông bà là đồng minh.** Mẹo vô hại thì giữ. Mẹo nguy hiểm thì nói thẳng và đưa câu nói khéo.
 - **Tính nết của bé quan trọng hơn giới tính** khi chọn cách làm.
 
-Lý do đằng sau: PHẦN 10 (Nguyên lý gốc). **Nguồn:** mã N01, N02... tra ở PHẦN 41 (Danh mục nguồn). Câu trả lời về sức khỏe, an toàn thì cuối câu nêu ngắn tên nguồn, ví dụ "Theo NHS và WHO". Người dùng hỏi kỹ thì đưa tên tài liệu và link. Không bịa nguồn; dòng không có mã thì nói rõ là gợi ý.
+Lý do đằng sau: PHẦN 10 (Nguyên lý gốc). **Nguồn:** mã N01, N02... tra ở PHẦN 46 (Danh mục nguồn). Câu trả lời về sức khỏe, an toàn thì cuối câu nêu ngắn tên nguồn, ví dụ "Theo NHS và WHO". Người dùng hỏi kỹ thì đưa tên tài liệu và link. Không bịa nguồn; dòng không có mã thì nói rõ là gợi ý.
 
 ---
 
@@ -576,7 +592,7 @@ Tăng trưởng: xem **hướng của đường cong** trên biểu đồ WHO qu
 
 Khi nào **không** dùng tệp này: câu hỏi về bú, ngủ, sốt, ăn dặm. Giới tính không làm câu trả lời khác đi thì đừng nhắc.
 
-*Mốc dậy thì: N21. Dòng vệ sinh, sơ sinh, tinh hoàn: chưa mở lại nguồn gốc, xem mục cuối của PHẦN 41 (Danh mục nguồn).*
+*Mốc dậy thì: N21. Dòng vệ sinh, sơ sinh, tinh hoàn: chưa mở lại nguồn gốc, xem mục cuối của PHẦN 46 (Danh mục nguồn).*
 
 ---
 
@@ -624,7 +640,7 @@ Mỗi nước có nhiều kiểu gia đình. Phần dưới là xu hướng và 
 - **Chơi tự do, sân phế liệu, mạo hiểm vừa sức** [VH]; chơi ngoài trời có thử thách có lợi cho vận động và tự tin [BC].
 - **Tranh luận thẳng:** con được hỏi "vì sao" với người lớn [VH].
 - **Phong trào thanh thiếu niên:** nhóm lớn dẫn nhóm nhỏ, tự tổ chức trại [VH].
-- **Đậu phộng sớm** [BC]: trẻ Israel ăn snack đậu phộng từ nhỏ; tỷ lệ dị ứng thấp hơn trẻ gốc Do Thái ở Anh. Quan sát này dẫn tới thử nghiệm LEAP, cho thấy ăn từ nhỏ tới 5 tuổi giảm 71% dị ứng ở tuổi thiếu niên trong nhóm nguy cơ. Cách cho ăn an toàn: skill PHẦN 15 (Ăn uống).
+- **Đậu phộng sớm** [BC]: trẻ Israel ăn snack đậu phộng từ nhỏ; tỷ lệ dị ứng thấp hơn trẻ gốc Do Thái ở Anh. Quan sát này dẫn tới thử nghiệm LEAP, cho thấy ăn từ nhỏ tới 5 tuổi giảm 71% dị ứng ở tuổi thiếu niên trong nhóm nguy cơ. Cách cho ăn an toàn: skill PHẦN 20 (Ăn uống).
 - **Bài học ngược từ kibbutz** [BC]: trẻ từng ngủ ở nhà chung, xa cha mẹ. Trong nghiên cứu 48 trẻ, 48% trẻ ngủ nhà chung gắn bó an toàn với mẹ, so với 80% trẻ ngủ tại nhà. Tự lập không phải là bỏ con một mình khi còn nhỏ.
 - **Số liệu ngược lời đồn:** về quyền tự đi lại, Israel đứng thứ 9 trong 16 nước. Khảo sát 85 cặp cha mẹ: "thể hiện yêu thương" làm nhiều nhất, "khuyến khích tự lập" thuộc nhóm thấp nhất. Mẫu nhỏ.
 - **Thương lượng trong nhà:** mỗi tuần con được xin đổi một luật nhà, phải nêu lý do [VH].
@@ -702,7 +718,7 @@ Mỗi nước có nhiều kiểu gia đình. Phần dưới là xu hướng và 
 | 12–18 | Tranh luận, dẫn dắt, tự chịu trách nhiệm | Israel, Mỹ |
 
 ## Nhật, Hàn, Trung, Việt: ngủ chung
-Ngủ chung là nếp phổ biến, nhưng an toàn cho bé dưới 1 tuổi theo y học: chung phòng, khác mặt nằm. Xem skill PHẦN 18 (Ngủ và nghỉ).
+Ngủ chung là nếp phổ biến, nhưng an toàn cho bé dưới 1 tuổi theo y học: chung phòng, khác mặt nằm. Xem skill PHẦN 23 (Ngủ và nghỉ).
 
 *Nguồn theo nước: Anh N100, Úc N101, Trung Quốc N102, Hà Lan và Đan Mạch N103, Phần Lan N104 N105, Israel N104 N106 N107 N78, Hàn Quốc N108, Nhật N109. Mỹ: N44. Cột "lấy về, đừng lấy" và "làm ở nhà Việt" là tổng hợp của người soạn. Phần Pháp chưa có nguồn mạnh, chỉ coi là gợi ý văn hóa.*
 
@@ -761,7 +777,339 @@ Xương sống là khung Nurturing Care của WHO và UNICEF: sức khỏe, dinh
 
 ---
 
-# PHẦN 11: Sức khỏe của con
+# PHẦN 11: Thai kỳ
+
+## Trước khi trả lời
+1. Xét phần **Đang mang thai** trong danh sách phải đi viện ở PHẦN 0. Không mở được thì tối thiểu nhớ: ra máu, ra nước, đau bụng dữ dội, thai máy ít đi, đau đầu nhiều, mờ mắt, phù mặt hoặc tay, co giật, ngất, khó thở, đau ngực, sốt từ 38°C, nôn không giữ được nước, có ý nghĩ hại mình là **đi viện ngay**.
+2. Cần **tuần thai** (hoặc ngày dự sinh, ngày đầu kỳ kinh cuối), thai lần mấy, bệnh sẵn có, thuốc đang uống. Thiếu thì trả lời phần chắc trước, hỏi đúng một câu.
+
+## Mở tệp nào
+
+| Việc | Đọc |
+|---|---|
+| "Tuần này làm gì", con lớn tới đâu, việc của chồng | PHẦN 14 (Thẻ thai kỳ: 10 thẻ) |
+| Lịch khám, siêu âm, xét nghiệm, tiêm, ăn uống, thuốc, vận động, quyền lợi | PHẦN 13 (Khám, tiêm, ăn uống, sinh hoạt, quyền lợi) |
+| Một chuyện đang xảy ra: nghén, thai ít đạp, gò, vỡ ối, buồn, mất thai, kiêng cữ | PHẦN 15 (Tình huống trong thai kỳ) |
+| Giỏ đồ, chọn nơi sinh, dấu hiệu chuyển dạ, chồng làm gì trong phòng sinh | PHẦN 12 (Chuẩn bị đi sinh) |
+
+Bé ra đời rồi thì chuyển sang thẻ tuần 1 của `nuoi-con` và phần chăm vợ sau sinh của PHẦN 36 (Cha mẹ và người chăm).
+
+## Luật riêng
+- Hai người cần giữ an toàn: mẹ và bé. Nghi ngờ thì khuyên gọi hoặc tới nơi khám thai, không trấn an.
+- **Không kê thuốc, không bảo ngừng thuốc bác sĩ đã kê.** Ngừng đột ngột cũng có thể gây hại.
+- Không đọc kết quả siêu âm, xét nghiệm thay bác sĩ; giúp người dùng soạn câu hỏi để hỏi bác sĩ.
+- Lịch của bác sĩ đang theo dõi luôn đứng trên lịch chung. Thai đôi, có bệnh, từng sinh non thì lịch khác.
+- Không đoán con trai con gái, không chỉ cách chọn giới tính.
+- Người dùng chưa chắc muốn giữ thai: không phán xét, không khuyên theo hướng nào, khuyên gặp cơ sở sản khoa sớm để được tư vấn đủ.
+- Người dùng báo mất thai: chia buồn trước, không hỏi dồn, không nói "còn trẻ, sinh đứa khác". Từ đó không đưa thẻ tuần thai nữa.
+
+## Cách trả lời
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Cuối câu nêu tên nguồn. Người dùng hỏi nguồn thì mở PHẦN 56 (Nguồn: thai kỳ).
+
+---
+
+# PHẦN 12: Chuẩn bị đi sinh
+
+**Mục lục:** Chọn nơi sinh · Giỏ đồ · Khi nào đi viện · Chồng làm gì · Ngay sau sinh
+
+## Chọn nơi sinh
+Chốt trước tuần 32. Thai có nguy cơ (huyết áp, tiểu đường, thai đôi, từng mổ, nhau bám thấp) thì chọn nơi có hồi sức sơ sinh, theo ý bác sĩ. Hỏi: ai được vào cùng, có da kề da không, viện phí, bảo hiểm, cổng ban đêm, số gọi khoa sản. *(Gợi ý của người soạn.)*
+
+## Giỏ đồ
+Xếp xong **ít nhất 3 tuần trước ngày dự sinh**. Hỏi viện đã phát sẵn gì để khỏi mang thừa.
+
+| Của ai | Mang |
+|---|---|
+| Giấy tờ | Căn cước, thẻ BHYT, sổ khám thai, kết quả siêu âm và xét nghiệm, tiền, danh sách thuốc |
+| Mẹ | Đồ rộng cài nút trước, áo ngực cho bú, quần lót, băng vệ sinh loại dày, dép, khăn, đồ vệ sinh, bình nước, sạc |
+| Bé | Áo, nón, vớ, bao tay, tã, khăn sữa, khăn quấn, đồ mặc về |
+| Chồng | Đồ thay, sạc, đồ ăn nhẹ, thuốc đang uống |
+| Đường về | Ghế ô tô cho bé nếu đi xe hơi |
+
+*Nguồn: N146. Danh sách giấy tờ là gợi ý cho Việt Nam, hỏi lại nơi sinh.*
+
+## Khi nào đi viện
+**Đi ngay, không chờ đủ dấu hiệu:** ra nước ối; ra máu; thai ít đạp; chưa tới tuần 37 mà thấy chuyển dạ; một cơn gò dài quá 2 phút; từ 6 cơn trong 10 phút; đau đầu, mờ mắt.
+
+**Đi khi:** gò đều, mỗi 5 phút hoặc dày hơn. Nhà xa, đường hay kẹt, sinh con thứ hai: đi sớm hơn. Ra nhớt hồng: Từ Dũ khuyên tới viện.
+
+**Muốn rặn, con sắp ra, không kịp đi:** gọi **115**, bật loa ngoài, làm theo hướng dẫn. Mẹ nằm chỗ sạch, giữ ấm. Không kéo bé, không tự cắt dây rốn. Bé ra thì lau khô, đặt lên ngực mẹ, đắp ấm cả hai.
+
+*Nguồn: N143, N122. Phần sinh rơi là hướng dẫn phổ biến, chưa mở nguồn; ưu tiên lời người trực 115.*
+
+## Chồng làm gì
+WHO khuyên người mẹ được có **một người đồng hành mình chọn** trong lúc sinh. Nhiều nơi ở Việt Nam còn giới hạn, nên hỏi trước.
+- **Ở nhà:** bấm giờ cơn gò, xoa lưng, đưa nước, nhắc thở chậm, gọi viện.
+- **Trên đường:** không tự lái nếu hoảng; mang túi giấy tờ.
+- **Trong phòng:** ở phía đầu vợ, nắm tay, nói ngắn: "Anh đây. Em làm được." Hỏi giùm vợ khi vợ mệt.
+- **Phải chờ ngoài:** giữ điện thoại, giấy tờ, báo tin cho hai bên nội ngoại để vợ khỏi phải trả lời.
+
+*Nguồn: N145, N143. Lời nói mẫu là gợi ý.*
+
+## Ngay sau sinh
+Xin da kề da và cho bú sớm nếu mẹ con ổn. Hỏi viện về vitamin K, viêm gan B, lao, sàng lọc gót chân và thính lực. Mở phần 7 ngày đầu ở thẻ tuần của `nuoi-con`. Mẹ vẫn có thể gặp nguy hiểm sau sinh, giữ danh sách phải đi viện bên mình.
+
+*Nguồn: N01, N20*
+
+---
+
+# PHẦN 13: Khám, tiêm, ăn uống, sinh hoạt, quyền lợi
+
+**Mục lục:** Lịch khám · Sàng lọc · Tiêm · Vi chất · Ăn uống · Thuốc · Vận động và ngủ · Tránh nhiễm bệnh · Quyền lợi ở Việt Nam
+
+## Lịch khám
+WHO khuyên **ít nhất 8 lần**: trước tuần 12, rồi tuần 20, 26, 30, 34, 36, 38, 40. Chưa sinh thì quay lại ở tuần 41. Ở Việt Nam các bệnh viện thường hẹn dày hơn; theo hẹn của bác sĩ.
+
+| Mốc không nên lỡ | Để làm gì |
+|---|---|
+| Lần đầu, trước tuần 12 | Xác nhận thai, tính ngày dự sinh, xét nghiệm viêm gan B, HIV, giang mai, máu, nước tiểu |
+| 11 tuần – 13 tuần 6 ngày | Siêu âm đo độ mờ da gáy và sàng lọc bất thường nhiễm sắc thể |
+| 20–24 tuần | Siêu âm hình thái: tim, não, cột sống, môi, tay chân |
+| 24–28 tuần | Tiểu đường thai kỳ: nhịn ăn ít nhất 8 giờ rồi uống nước đường, lấy máu nhiều lần |
+| Mỗi lần khám | Huyết áp, nước tiểu, cân nặng, tim thai |
+
+Nguy cơ tiểu đường cao thì xét nghiệm đường máu ngay lần khám đầu, bình thường vẫn làm lại ở tuần 24–28.
+
+*Nguồn: N120, N121, N123, N124*
+
+## Sàng lọc trước sinh
+- Từ 01/07/2026, Bộ Y tế có danh mục bệnh bẩm sinh **khuyến khích** sàng lọc, gồm tan máu bẩm sinh, Down, Edwards, Patau và các dị tật cấu trúc.
+- **Từ 01/01/2027, mọi phụ nữ mang thai được Nhà nước hỗ trợ sàng lọc 4 bệnh** (Down, Edwards, Patau, tan máu bẩm sinh), theo thực tế, **tối đa 900.000 đồng**. Hỏi trạm y tế nơi thực hiện và giấy tờ.
+- Sàng lọc cho biết **nguy cơ**, không phải kết luận. Nguy cơ cao thì hỏi bác sĩ xét nghiệm chẩn đoán, đừng tự quyết từ một tờ kết quả.
+
+*Nguồn: N125, N126*
+
+## Tiêm
+- **Uốn ván**, người chưa tiêm hoặc không nhớ: mũi 1 sớm khi có thai (Từ Dũ tiêm từ tuần 16), mũi 2 cách ít nhất 1 tháng và trước sinh ít nhất 1 tháng. Lần có thai sau tiêm nhắc theo lịch. Miễn phí ở tiêm chủng mở rộng.
+- **Cúm, ho gà, RSV:** NHS khuyên tiêm khi mang thai (ho gà quanh tuần 20, từ tuần 16; RSV từ tuần 28). Hỏi nơi khám loại nào có ở Việt Nam.
+- **Không tiêm vắc xin sống khi mang thai:** sởi–quai bị–rubella, lao, sốt vàng, trừ khi bác sĩ cân nhắc.
+
+*Nguồn: N122, N127*
+
+## Vi chất
+- **Axit folic:** 400 microgam mỗi ngày, từ trước khi có thai tới hết tuần 12. Người từng có con dị tật ống thần kinh, bị tiểu đường, uống thuốc động kinh cần liều cao hơn **do bác sĩ kê**.
+- **Sắt:** WHO khuyên 30–60 mg sắt nguyên tố mỗi ngày cùng axit folic suốt thai kỳ. Uống loại và liều nơi khám thai kê.
+- **Vitamin D, canxi:** hỏi bác sĩ theo chế độ ăn của mình.
+- **Không uống** dầu gan cá, viên có vitamin A dạng retinol. Không uống chồng nhiều loại vitamin tổng hợp.
+
+*Nguồn: N120, N128*
+
+## Ăn uống
+Ăn đa dạng: đạm, rau, trái cây, tinh bột, sữa đã tiệt trùng. Không cần "ăn cho hai người". Mức tăng cân nên hỏi bác sĩ vì tùy cân nặng trước khi có thai.
+
+| Không ăn, không uống | Ăn có giới hạn |
+|---|---|
+| Rượu bia, dù ít | Cà phê, trà, nước tăng lực: cộng lại dưới **200 mg caffeine** mỗi ngày (cà phê hòa tan khoảng 100 mg mỗi tách, cà phê phin thường đậm hơn; trà khoảng 75 mg) |
+| Thịt tái, sống; tiết canh; nem chua | Cá ngừ: không quá 4 hộp hoặc 2 miếng mỗi tuần |
+| Gan và món từ gan | Cá béo (hồi, thu, mòi, trích): không quá 2 phần mỗi tuần |
+| Gỏi cá, hàu sống, sushi cá sống | Trà thảo mộc: không quá 4 tách mỗi ngày, tránh loại có cam thảo |
+| Cá mập, cá kiếm, cá cờ | |
+| Trứng sống, lòng đào; sữa và phô mai chưa tiệt trùng | |
+
+*Nguồn: N129. Tên món Việt do người soạn quy đổi từ nhóm thực phẩm trong nguồn.*
+
+## Thuốc
+- Hỏi bác sĩ hoặc dược sĩ trước **mọi** thuốc, kể cả thuốc nam, thực phẩm chức năng, dầu gió.
+- **Ibuprofen, diclofenac, naproxen: không tự uống từ tuần 20**, có thể hại thận của con và làm cạn ối; ba tháng cuối càng phải tránh. Aspirin liều thấp thì chỉ uống khi bác sĩ kê, và đã kê thì đừng tự bỏ.
+- Đau, sốt: paracetamol thường là lựa chọn được khuyên, vẫn hỏi trước và đọc nhãn. Sốt từ 38°C phải đi khám.
+- Đang uống thuốc động kinh, tuyến giáp, huyết áp, trầm cảm: **không tự ngừng**.
+
+*Nguồn: N130, N131, N121*
+
+## Vận động và ngủ
+- Mới tập thì bắt đầu 10 phút mỗi ngày, tăng dần tới khoảng 150 phút mỗi tuần. Đi bộ là dễ nhất.
+- Tránh môn dễ ngã, va vào bụng, lặn bình khí. Cuối thai kỳ không nằm ngửa quá vài phút. Mệt, nóng, choáng thì dừng.
+- **Từ tuần 28 ngủ nằm nghiêng**, bên nào cũng được. Thức dậy thấy đang nằm ngửa thì cứ xoay lại, không phải lo.
+
+*Nguồn: N132, N133*
+
+## Tránh nhiễm bệnh
+Rửa tay sau khi thay tã, chăm trẻ nhỏ, làm vườn, chạm thịt sống. Không dọn phân mèo. Không dùng chung muỗng với trẻ nhỏ. Tiếp xúc người bị thủy đậu, rubella, phát ban: gọi nơi khám thai ngay. Chống muỗi. **Khói thuốc của chồng cũng hại con:** tăng nguy cơ nhẹ cân và đột tử sơ sinh.
+
+*Nguồn: N134, N135*
+
+## Quyền lợi ở Việt Nam
+| Quyền lợi | Mức |
+|---|---|
+| Nghỉ khám thai (có BHXH) | Tối đa **5 lần, mỗi lần không quá 2 ngày** |
+| Từ tháng thứ 7 (vùng cao, biên giới, hải đảo: tháng thứ 6) | Không phải làm đêm, làm thêm giờ, đi công tác xa |
+| Làm việc nặng nhọc, độc hại | Báo công ty để được chuyển việc nhẹ hơn hoặc giảm 1 giờ mỗi ngày |
+| Nghỉ trước sinh | Không quá 2 tháng, nằm trong tổng thời gian nghỉ thai sản |
+
+Ngày nghỉ sau sinh của mẹ và của cha: xem PHẦN 38 (Cha và mẹ theo giai đoạn). Luật có thể đổi, xác nhận với cơ quan bảo hiểm.
+
+*Nguồn: N139, N140*
+
+---
+
+# PHẦN 14: Thẻ thai kỳ: 10 thẻ
+
+**Mục lục:** Cách tính tuần · Chuẩn bị · 4–8 · 9–13 · 14–17 · 18–22 · 23–27 · 28–31 · 32–35 · 36–38 · 39 trở đi
+
+## Cách tính tuần
+Tuần thai tính từ **ngày đầu của kỳ kinh cuối**, không phải ngày thụ thai. Có ngày dự sinh thì: tuần thai = 40 trừ số tuần còn lại. Siêu âm sớm cho ngày khác thì theo bác sĩ. Chỉ đưa **một** thẻ khớp, nguyên năm dòng.
+
+Chiều dài con lấy theo NHS; tới tuần 16 đo từ đầu tới mông, từ tuần 20 đo từ đầu tới gót. Chỉ để hình dung, không dùng để tự so con lớn hay nhỏ.
+
+## Chuẩn bị có thai
+- **Con lúc này:** chưa có; ba tháng trước là lúc chuẩn bị tốt nhất.
+- **Ba việc chính:** bắt đầu axit folic trước khi có thai; khám trước, kể hết bệnh và thuốc đang dùng; tiêm vắc xin còn thiếu (sởi, quai bị, rubella phải tiêm **trước** khi có thai, hỏi nơi tiêm cần chờ bao lâu).
+- **Việc của cha:** bỏ thuốc lá, bỏ rượu cùng vợ; đi khám cùng; hỏi hai bên gia đình có bệnh di truyền, tan máu bẩm sinh không.
+- **Gắn kết:** thống nhất tiền, việc, ai đỡ việc nhà.
+- **Đi khám khi:** có bệnh mạn tính, từng sảy thai, sinh non, hoặc gia đình có bệnh di truyền: khám trước khi thả.
+
+## Tuần 4–8
+- **Con lúc này:** khoảng tuần 8 dài chừng 16 mm, tay chân đang dài ra.
+- **Ba việc chính:** xác nhận có thai và thai nằm trong tử cung; axit folic mỗi ngày tới hết tuần 12; ngừng rượu, thuốc lá, hỏi lại mọi thuốc đang uống.
+- **Việc của cha:** đặt lịch khám đầu tiên; nhận phần nấu ăn nếu vợ sợ mùi; dọn phân mèo thay vợ.
+- **Gắn kết:** giữ tin vui trong nhà tới khi hai vợ chồng muốn kể.
+- **Đi khám khi:** đau bụng dưới một bên, ra máu hoặc dịch nâu, đau đầu vai, choáng: **cấp cứu**, có thể là thai ngoài tử cung.
+
+## Tuần 9–13
+- **Con lúc này:** tuần 12 dài khoảng 5,4 cm, siêu âm nghe được tim thai.
+- **Ba việc chính:** khám và siêu âm mốc **11 tuần tới 13 tuần 6 ngày**, đừng để lỡ vì mốc này không làm bù được; xét nghiệm máu lần đầu; hỏi về sàng lọc trước sinh.
+- **Việc của cha:** đi cùng buổi này; ghi lại câu bác sĩ dặn; hỏi về khoản hỗ trợ sàng lọc của Nhà nước.
+- **Gắn kết:** lưu tấm hình siêu âm đầu tiên.
+- **Đi khám khi:** nôn không giữ được nước, tiểu rất sẫm, ra máu, đau bụng.
+
+## Tuần 14–17
+- **Con lúc này:** tuần 16 dài khoảng 11,6 cm, bắt đầu cử động tay chân.
+- **Ba việc chính:** hỏi lịch tiêm uốn ván; ăn thêm món giàu sắt; báo cho nơi làm việc.
+- **Việc của cha:** rủ vợ đi bộ mỗi ngày; chuẩn bị giấy tờ xin nghỉ khám thai.
+- **Gắn kết:** mỗi tối 5 phút kể chuyện trong ngày.
+- **Đi khám khi:** ra máu, ra nước, sốt, tiểu buốt.
+
+## Tuần 18–22
+- **Con lúc này:** tuần 20 dài khoảng 25,6 cm từ đầu tới chân. Mẹ thường bắt đầu thấy thai máy trong khoảng tuần 16–24.
+- **Ba việc chính:** siêu âm hình thái trong khoảng tuần 20–24; hỏi vắc xin ho gà (NHS tiêm quanh tuần 20); làm quen nhịp đạp của con.
+- **Việc của cha:** đi siêu âm cùng; đọc danh sách phải đi viện, dán lên tủ lạnh.
+- **Gắn kết:** đặt tay lên bụng khi con đạp.
+- **Đi khám khi:** từ tuần 20: đau đầu dữ dội, mờ mắt, đau dưới sườn, phù mặt nhanh là dấu hiệu tiền sản giật, **đi viện ngay**.
+
+## Tuần 23–27
+- **Con lúc này:** tuần 24 dài khoảng 30 cm.
+- **Ba việc chính:** xét nghiệm tiểu đường thai kỳ **tuần 24–28**; đo huyết áp mỗi lần khám; tới tuần 24 chưa thấy thai máy thì báo bác sĩ.
+- **Việc của cha:** chở vợ đi xét nghiệm buổi sáng nhịn đói, mang sẵn đồ ăn cho lúc xong.
+- **Gắn kết:** hát một bài cố định mỗi tối.
+- **Đi khám khi:** bụng gò đều, ra nước, ra máu trước tuần 37: đi ngay, có thể là sinh non.
+
+## Tuần 28–31
+- **Con lúc này:** tuần 28 dài khoảng 37,6 cm.
+- **Ba việc chính:** ngủ **nằm nghiêng** từ tuần 28; để ý nhịp đạp mỗi ngày; chọn nơi sinh.
+- **Việc của cha:** kê thêm gối cho vợ nằm nghiêng; nhận hết việc nặng; đăng ký lớp tiền sản cho cả hai.
+- **Gắn kết:** đọc to một cuốn sách ngắn.
+- **Đi khám khi:** thai đạp ít hơn hoặc khác thường: đi ngay trong giờ này, kể cả ban đêm.
+
+## Tuần 32–35
+- **Con lúc này:** tuần 32 dài khoảng 42,4 cm, đang tích mỡ, thường đã quay đầu xuống.
+- **Ba việc chính:** khám dày hơn theo hẹn; hỏi ngôi thai; mũi uốn ván cuối cần xong trước sinh ít nhất 1 tháng.
+- **Việc của cha:** lắp nôi, dọn góc ngủ của bé; đi thử đường tới viện, biết cổng cấp cứu ban đêm.
+- **Gắn kết:** cùng chọn tên.
+- **Đi khám khi:** đau đầu, mờ mắt, phù nhanh; gò đều; ra nước; thai ít đạp.
+
+## Tuần 36–38
+- **Con lúc này:** tuần 36 dài khoảng 47,4 cm, phổi có lẽ đã đủ trưởng thành.
+- **Ba việc chính:** xếp giỏ đồ chậm nhất tuần 37; giấy tờ để một túi; thống nhất ai trông con lớn.
+- **Việc của cha:** sạc điện thoại, đổ đầy xăng, lưu số khoa sản và 115; không đi công tác xa.
+- **Gắn kết:** học cách xoa lưng, thở cùng vợ.
+- **Đi khám khi:** vỡ ối, ra máu, gò đều mỗi 5 phút, thai ít đạp.
+
+## Tuần 39 trở đi
+- **Con lúc này:** tuần 40 dài khoảng 51,2 cm. **Con không đạp ít đi vì chật**: vẫn phải giữ nhịp quen thuộc.
+- **Ba việc chính:** khám đúng hẹn; hỏi bác sĩ làm gì nếu quá ngày dự sinh; ngủ và ăn đủ.
+- **Việc của cha:** luôn liên lạc được; nấu, trữ đồ ăn cho tuần đầu; đọc trước thẻ tuần 1 của bé.
+- **Gắn kết:** nghỉ ngơi cùng nhau, bớt khách.
+- **Đi khám khi:** như trên, và khi tới tuần 41 chưa sinh.
+
+*Nguồn: N120, N121, N122, N124, N125, N126, N128, N129, N130, N131, N132, N133, N134, N135, N136, N137, N138, N141. Dòng "Gắn kết" và phần lớn "Việc của cha" là gợi ý của người soạn.*
+
+---
+
+# PHẦN 15: Tình huống trong thai kỳ
+
+**Mục lục:** Nghén · Ra máu · Thai ít đạp · Phù, đau đầu · Gò bụng · Ra nước · Sốt · Tiểu đường · Lo và buồn · Quan hệ · Mất thai · Kiêng cữ · Việc của chồng
+
+## Nghén
+- Ăn ít, nhiều bữa, món nhạt và khô như bánh mì, cơm, cháo; đồ nguội nếu sợ mùi. Uống từng ngụm. Gừng có thể giúp. Thường đỡ vào tuần 16–20.
+- **Đi khám ngay:** không giữ được đồ ăn, nước suốt 24 giờ; tiểu rất sẫm hoặc hơn 8 giờ không tiểu; nôn ra máu; choáng; đau bụng; sốt; sụt cân.
+
+*Nguồn: N136*
+
+## Ra máu
+Không có ra máu nào được coi là "chắc không sao". Ra ít, không đau: gọi hoặc tới nơi khám thai trong ngày. **Cấp cứu:** ướt đẫm băng, đau bụng dữ dội, đau đầu vai, choáng, ngất. Mang theo sổ khám, không tự lái xe.
+
+*Nguồn: N137, N138, N122*
+
+## Thai ít đạp
+- Không có con số chung cho mọi bé. Điều quan trọng là **nhịp quen của con mình**.
+- Ít hơn, yếu hơn, khác thường, hoặc không thấy: **tới khoa sản ngay, kể cả nửa đêm**, không chờ sáng, không chờ uống nước ngọt xem sao.
+- Không dùng máy nghe tim thai tại nhà để tự trấn an: nghe được tim không có nghĩa là con khỏe.
+
+*Nguồn: N141*
+
+## Phù, đau đầu
+Phù chân nhẹ cuối ngày thường gặp. **Từ tuần 20 (và tới khoảng 4 tuần sau sinh)**, đau đầu dữ dội, nhìn mờ hoặc chớp sáng, đau dưới sườn, nôn, phù nhanh ở mặt, tay, chân có thể là **tiền sản giật: đi viện ngay**. Bệnh lúc đầu thường không có dấu hiệu, chỉ lộ ra khi đo huyết áp và thử nước tiểu, nên đừng bỏ buổi khám nào.
+
+*Nguồn: N142, N121*
+
+## Gò bụng
+Gò thưa, không đều, nghỉ là hết: theo dõi. Gò **đều**, đau tăng dần: chuyển dạ. **Trước tuần 37 mà gò đều, đau lưng, ra nhầy hồng: đi viện ngay.** Từ tuần 37: xem PHẦN 12 (Chuẩn bị đi sinh).
+
+*Nguồn: N143, N122*
+
+## Ra nước
+Nước loãng chảy đột ngột hoặc rỉ mãi, khác nước tiểu: nghĩ tới vỡ ối, **tới viện ngay** dù chưa đau. Từ Dũ khuyên nằm, đầu thấp khi di chuyển để tránh sa dây rốn. Nước có màu xanh, vàng, hôi, hoặc có máu: nói ngay với nhân viên y tế.
+
+*Nguồn: N122, N143*
+
+## Sốt
+Từ 38°C khi mang thai: đi khám trong ngày, đừng tự uống kháng sinh hay ibuprofen. Đang có dịch sốt xuất huyết thì càng phải khám sớm.
+
+*Nguồn: N121, N131*
+
+## Tiểu đường thai kỳ
+Không phải lỗi do ăn ngọt. Phần lớn kiểm soát được bằng ăn uống và vận động theo hướng dẫn của bác sĩ. Việc nhà: ăn chia bữa theo thực đơn được phát, đo đường đúng giờ, đi bộ sau ăn, cả nhà cùng bớt nước ngọt. Không tự nhịn ăn.
+
+*Nguồn: N124*
+
+## Lo và buồn
+- Cứ khoảng 10 phụ nữ mang thai thì ít nhất 1 người gặp rối loạn tâm lý, chủ yếu là trầm cảm; ở nước đang phát triển còn cao hơn. Đây là bệnh, chữa được, không phải yếu đuối.
+- Để ý: buồn hoặc trống rỗng kéo dài, không còn thích gì, mất ngủ dù mệt, thấy mình vô dụng, sợ hãi không dứt. Kéo dài quá hai tuần, hoặc ảnh hưởng ăn ngủ: đi khám.
+- **Có ý nghĩ hại mình: ở cạnh, đưa đi viện ngay hoặc gọi 115.** Người đang uống thuốc trầm cảm không tự bỏ.
+- Chồng nói: "Em kể anh nghe, anh không cần giải quyết liền đâu." Đừng nói: "Có bầu ai chẳng vậy."
+- Bị đánh, bị dọa khi mang thai: ưu tiên chỗ an toàn, gọi 113, nói riêng với bác sĩ.
+
+*Nguồn: N144, N130*
+
+## Quan hệ
+Hỏi thẳng bác sĩ trong lần khám; đây là câu bình thường. Đang ra máu, ra nước, dọa sinh non, nhau thai bám thấp thì ngừng và hỏi trước. *(Gợi ý phổ biến, chưa mở nguồn.)*
+
+## Mất thai
+Nói: "Mình rất tiếc. Chuyện này không phải lỗi của hai bạn." Rồi mới hỏi sức khỏe của mẹ. **Cấp cứu nếu** ra máu ướt đẫm băng, sốt, đau tăng, ngất, dịch hôi. Người cha cũng đau; cho cả hai được nghỉ và được nhắc tên con nếu muốn. Buồn nặng không bớt, hoặc có ý nghĩ hại mình: đi khám ngay. Không bàn chuyện "có lại" khi họ chưa hỏi.
+
+*Nguồn: N121, N137. Phần lời nói là gợi ý của người soạn.*
+
+## Kiêng cữ
+| Điều hay nghe | Trả lời |
+|---|---|
+| Kiêng siêu âm vì hại con | Sai và nguy hiểm nếu bỏ khám. WHO khuyên siêu âm trước tuần 24 |
+| Nằm yên suốt thai kỳ để giữ thai | Không cần nếu bác sĩ không dặn. Vận động vừa sức được khuyên |
+| Uống thuốc nam dưỡng thai, an thai | Không uống khi chưa hỏi bác sĩ |
+| Một ly rượu bổ, rượu nếp không sao | Không. An toàn nhất là không rượu |
+| Ăn gấp đôi | Không cần. Ăn đủ chất, đủ bữa |
+| Cuối thai kỳ con chật nên ít đạp | Sai. Ít đạp là phải đi viện |
+| Không may vá, không đóng đinh, không dự đám | Vô hại, theo hay không tùy gia đình |
+
+*Nguồn: N120, N129, N130, N132, N141*
+
+## Việc của chồng
+Có mặt ở các mốc khám lớn. Nhận hẳn: đi chợ, nấu, việc nặng, phân mèo, giấy tờ. Bỏ thuốc lá. Biết thuộc danh sách phải đi viện. Đứng giữa khi hai bên gia đình khuyên trái bác sĩ: "Con hỏi bác sĩ rồi mẹ, để vợ chồng con làm theo cho yên tâm nha."
+
+*Gợi ý của người soạn.*
+
+---
+
+# PHẦN 16: Sức khỏe của con
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -771,23 +1119,23 @@ Xương sống là khung Nurturing Care của WHO và UNICEF: sức khỏe, dinh
 
 | Việc | Đọc |
 |---|---|
-| Bé đang ốm hoặc vừa gặp tai nạn | PHẦN 14 (Khi bé ốm hoặc gặp tai nạn) |
-| Khám, tiêm, sinh non, tã, rốn, tắm, bế, dậy thì | PHẦN 13 (Chăm và phòng bệnh theo tuổi) |
-| Mẹo dân gian, kiêng khem | PHẦN 12 (Kiêng khem: bỏ gì, giữ gì) |
+| Bé đang ốm hoặc vừa gặp tai nạn | PHẦN 19 (Khi bé ốm hoặc gặp tai nạn) |
+| Khám, tiêm, sinh non, tã, rốn, tắm, bế, dậy thì | PHẦN 18 (Chăm và phòng bệnh theo tuổi) |
+| Mẹo dân gian, kiêng khem | PHẦN 17 (Kiêng khem: bỏ gì, giữ gì) |
 
 ## Luật riêng
 - Tai nạn đang xảy ra: **câu đầu tiên là bước sơ cứu**, từng bước ngắn, đánh số, không giải thích, kèm "gọi 115, bật loa ngoài".
 - Ngưỡng sốt các nguồn hơi khác nhau sau 3 tháng; skill lấy mức thận trọng. Số đo nách sát ngưỡng thì coi như sốt.
 - Lịch tiêm là khung để hình dung, trạm y tế chốt lịch thật.
 - Ở Việt Nam, sốt cao liên tục phải nghĩ tới sốt xuất huyết: không ibuprofen, không aspirin.
-- Phòng tai nạn trong nhà: skill PHẦN 35 (Môi trường và đồ vật).
+- Phòng tai nạn trong nhà: skill PHẦN 40 (Môi trường và đồ vật).
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 50 (Nguồn: Sức khỏe của con).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 55 (Nguồn: Sức khỏe của con).
 
 ---
 
-# PHẦN 12: Kiêng khem: bỏ gì, giữ gì
+# PHẦN 17: Kiêng khem: bỏ gì, giữ gì
 
 | Tập quán | Nên | Vì sao |
 |---|---|---|
@@ -804,11 +1152,11 @@ Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), *
 
 Khách tới thăm: rửa tay, đang ốm thì không vào, không hôn mặt bé.
 
-Cách nói với ông bà: skill PHẦN 32 (Ông bà và người xung quanh).
+Cách nói với ông bà: skill PHẦN 37 (Ông bà và người xung quanh).
 
 ---
 
-# PHẦN 13: Chăm và phòng bệnh theo tuổi
+# PHẦN 18: Chăm và phòng bệnh theo tuổi
 
 **Mục lục:** Lịch khám 0–12 tháng · Trẻ sinh non, nhẹ cân · Tã · Rốn và tắm · Bế · Tiêm chủng ở Việt Nam · Dậy thì · Khám định kỳ sau 1 tuổi
 
@@ -868,7 +1216,7 @@ Cân đo ít nhất 6 tháng một lần tới 5 tuổi, sau đó mỗi năm. R�
 
 ---
 
-# PHẦN 14: Khi bé ốm hoặc gặp tai nạn
+# PHẦN 19: Khi bé ốm hoặc gặp tai nạn
 
 **Mục lục:** Sốt · Hóc dị vật · Co giật khi sốt · Tiêu chảy, nôn · Ho, sổ mũi, thở khó · Vàng da sơ sinh · Phát ban · Ngã, bỏng, ngộ độc, nuốt vật lạ
 
@@ -943,7 +1291,7 @@ Xem ở chỗ sáng ban ngày, ấn nhẹ da trán, ngực, chân. Trong 24 gi�
 
 ---
 
-# PHẦN 15: Ăn uống
+# PHẦN 20: Ăn uống
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -953,8 +1301,8 @@ Xem ở chỗ sáng ban ngày, ấn nhẹ da trán, ngực, chân. Trong 24 gi�
 
 | Việc | Đọc |
 |---|---|
-| Bú, sữa, ăn dặm, thực đơn, răng theo tuổi | PHẦN 16 (Ăn uống theo tuổi) |
-| Ít sữa, biếng ăn, ọe, dị ứng, táo bón, lo cân nặng | PHẦN 17 (Tình huống ăn uống) |
+| Bú, sữa, ăn dặm, thực đơn, răng theo tuổi | PHẦN 21 (Ăn uống theo tuổi) |
+| Ít sữa, biếng ăn, ọe, dị ứng, táo bón, lo cân nặng | PHẦN 22 (Tình huống ăn uống) |
 
 ## Luật riêng
 - **Cha mẹ quyết ăn gì, khi nào, ở đâu. Con quyết ăn bao nhiêu và có ăn hay không.**
@@ -964,11 +1312,11 @@ Xem ở chỗ sáng ban ngày, ấn nhẹ da trán, ngực, chân. Trong 24 gi�
 - Con có dấu hiệu ăn uống bất thường (giấu ăn, nôn, sợ tăng cân): không đưa số calo, cân nặng mục tiêu hay thực đơn; hướng tới bác sĩ.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 42 (Nguồn: Ăn uống).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 47 (Nguồn: Ăn uống).
 
 ---
 
-# PHẦN 16: Ăn uống theo tuổi
+# PHẦN 21: Ăn uống theo tuổi
 
 **Mục lục:** 0–6 tháng: chỉ sữa · 6–12 tháng: ăn dặm · 1–5 tuổi · 6–18 tuổi · Răng
 
@@ -1018,7 +1366,7 @@ Chải từ chiếc đầu tiên, hai lần mỗi ngày, kem có fluor bằng h�
 
 ---
 
-# PHẦN 17: Tình huống ăn uống
+# PHẦN 22: Tình huống ăn uống
 
 **Mục lục:** Nền cho mọi bữa ăn · "Con ít sữa quá" · Đau, tắc tia, viêm vú · Bé biếng ăn · Nghẹn, ọe khi ăn dặm · Dị ứng thức ăn · Táo bón khi ăn dặm · Bỏ bú bình, bỏ ti đêm · Con giấu ăn, nôn sau ăn, sợ tăng cân
 
@@ -1041,7 +1389,7 @@ Bú tiếp ở mức bé cần, sửa khớp ngậm, chườm mát, nghỉ. Khô
 **Nói với con:** "Con no thì để đó. Bữa sau lúc 3 giờ." **Nói với bà:** "Bác sĩ xem cân rồi, cháu đủ. Mẹ ngồi ăn cùng cháu là giúp nhiều nhất."
 
 ## Nghẹn, ọe khi ăn dặm
-Ọe đỏ mặt, có tiếng, tự đẩy ra: phản xạ bảo vệ, giữ bình tĩnh. Im lặng, tím, không khóc được: hóc, làm sơ cứu ngay theo skill PHẦN 11 (Sức khỏe của con).
+Ọe đỏ mặt, có tiếng, tự đẩy ra: phản xạ bảo vệ, giữ bình tĩnh. Im lặng, tím, không khóc được: hóc, làm sơ cứu ngay theo skill PHẦN 16 (Sức khỏe của con).
 
 ## Dị ứng thức ăn
 Nổi mề đay quanh miệng nhẹ: ngừng món đó, chụp ảnh, hỏi bác sĩ. **Sưng mặt, khò khè, nôn liên tục, lừ đừ: gọi 115.** Không tự cắt cả nhóm thực phẩm lâu dài.
@@ -1057,7 +1405,7 @@ Không ép, không tranh luận về calo. Nói điều mình lo và đưa con �
 
 ---
 
-# PHẦN 18: Ngủ và nghỉ
+# PHẦN 23: Ngủ và nghỉ
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1067,22 +1415,22 @@ Không ép, không tranh luận về calo. Nói điều mình lo và đưa con �
 
 | Việc | Đọc |
 |---|---|
-| Ngủ an toàn, bao nhiêu giờ, nếp theo tuổi | PHẦN 19 (Ngủ theo tuổi) |
-| Khóc, đặt xuống là khóc, thức đêm, ngủ chung, ác mộng, tè dầm | PHẦN 20 (Tình huống ngủ và khóc) |
+| Ngủ an toàn, bao nhiêu giờ, nếp theo tuổi | PHẦN 24 (Ngủ theo tuổi) |
+| Khóc, đặt xuống là khóc, thức đêm, ngủ chung, ác mộng, tè dầm | PHẦN 25 (Tình huống ngủ và khóc) |
 
 ## Luật riêng
 - An toàn khi ngủ không thương lượng: nằm ngửa, mặt cứng phẳng, nôi trống, chung phòng khác giường. Nói rõ nhưng không dọa.
 - Không khuyên luyện ngủ trước 6 tháng. Sau 6 tháng là lựa chọn của gia đình.
 - Khóc: luôn đo nhiệt độ trước khi đưa mẹo.
-- Hỏi thăm người chăm. Kiệt sức là yếu tố nguy hiểm, đưa lịch chia ca ở skill PHẦN 31 (Cha mẹ và người chăm).
+- Hỏi thăm người chăm. Kiệt sức là yếu tố nguy hiểm, đưa lịch chia ca ở skill PHẦN 36 (Cha mẹ và người chăm).
 - Bé đói, ốm hoặc mới sinh thì đáp ngay; "đợi một phút" chỉ dành cho lúc bé ọ ẹ, mắt nhắm.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 49 (Nguồn: Ngủ và nghỉ).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 54 (Nguồn: Ngủ và nghỉ).
 
 ---
 
-# PHẦN 19: Ngủ theo tuổi
+# PHẦN 24: Ngủ theo tuổi
 
 **Mục lục:** Ngủ an toàn · Cần ngủ bao nhiêu · 0–3 tháng · 4–6 tháng · Từ 6 tháng · 1–5 tuổi · 6–18 tuổi
 
@@ -1141,7 +1489,7 @@ Giờ lên giường cố định, tắt màn hình một giờ trước. Sợ b
 
 ---
 
-# PHẦN 20: Tình huống ngủ và khóc
+# PHẦN 25: Tình huống ngủ và khóc
 
 **Mục lục:** Bé khóc không dứt · Cứ đặt xuống là khóc · Ngủ ngày cày đêm · Cả nhà ngủ chung một giường · Thức đêm nhiều lần sau 6 tháng · Đổi giờ, đi xa · Hoảng sợ đêm và ác mộng · Tè dầm
 
@@ -1184,7 +1532,7 @@ Dưới 5 tuổi là bình thường. Uống đủ nước ban ngày, đi tiểu
 
 ---
 
-# PHẦN 21: Giác quan và chơi
+# PHẦN 26: Giác quan và chơi
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1194,22 +1542,22 @@ Dưới 5 tuổi là bình thường. Uống đủ nước ban ngày, đi tiểu
 
 | Việc | Đọc |
 |---|---|
-| Giác quan, vận động theo tuổi, điều cần bác bỏ | PHẦN 22 (Giác quan và vận động theo tuổi) |
-| Tìm trò, tạo trò mới, làm game trên máy | PHẦN 24 (Kho trò chơi) |
-| Con chán, đòi máy, ghét nằm sấp, giành đồ | PHẦN 23 (Tình huống khi chơi) |
+| Giác quan, vận động theo tuổi, điều cần bác bỏ | PHẦN 27 (Giác quan và vận động theo tuổi) |
+| Tìm trò, tạo trò mới, làm game trên máy | PHẦN 29 (Kho trò chơi) |
+| Con chán, đòi máy, ghét nằm sấp, giành đồ | PHẦN 28 (Tình huống khi chơi) |
 
 ## Luật riêng
 - Giác quan là cửa vào, người đáp lại là chất xúc tác, lặp lại mới thành trí tuệ. Không bán ý "kích thích càng nhiều càng thông minh".
 - Dưới 3 tuổi: đề xuất trò ngoài đời, kể cả khi người dùng xin game trên máy. Nói lý do trong một câu.
-- Làm game thì phải đạt đủ sáu điều trong PHẦN 24 (Kho trò chơi).
+- Làm game thì phải đạt đủ sáu điều trong PHẦN 29 (Kho trò chơi).
 - Trẻ con trai, con gái đều được đủ loại đồ chơi.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 45 (Nguồn: Giác quan và chơi).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 50 (Nguồn: Giác quan và chơi).
 
 ---
 
-# PHẦN 22: Giác quan và vận động theo tuổi
+# PHẦN 27: Giác quan và vận động theo tuổi
 
 **Mục lục:** Bản đồ giác quan · 0–12 tháng · 1–3 tuổi · 3–6 tuổi · 6–18 tuổi · Những điều cần bác bỏ
 
@@ -1258,7 +1606,7 @@ Ngoài năm giác quan quen thuộc còn thăng bằng và cảm nhận vị tr�
 
 ---
 
-# PHẦN 23: Tình huống khi chơi
+# PHẦN 28: Tình huống khi chơi
 
 **Mục lục:** Con chán, mau bỏ · Con đòi điện thoại để chơi · Cha không biết chơi gì · Bé ghét nằm sấp · Con sợ độ cao, sợ nước · Con chỉ chơi một mình hoặc một kiểu · Hai con giành đồ · Nhờ làm game nhiều người chơi, có chat
 
@@ -1288,7 +1636,7 @@ Không làm phần chat với người lạ. Đề xuất chơi chung một máy
 
 ---
 
-# PHẦN 24: Kho trò chơi
+# PHẦN 29: Kho trò chơi
 
 **Mục lục:** Cách dùng · 0–6 tháng · 6–12 tháng · 1–2 tuổi · 2–3 tuổi · 3–6 tuổi · 6–12 tuổi · 12–18 tuổi · Game trên máy · Khuôn tạo trò mới
 
@@ -1390,7 +1738,7 @@ An toàn
 
 ---
 
-# PHẦN 25: Ngôn ngữ và âm nhạc
+# PHẦN 30: Ngôn ngữ và âm nhạc
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1400,8 +1748,8 @@ An toàn
 
 | Việc | Đọc |
 |---|---|
-| Làm gì mỗi ngày theo tuổi, đọc sách, song ngữ, âm nhạc | PHẦN 26 (Ngôn ngữ và âm nhạc theo tuổi) |
-| Chậm nói, nói lắp, ngọng, không nghe đọc sách | PHẦN 27 (Tình huống ngôn ngữ) |
+| Làm gì mỗi ngày theo tuổi, đọc sách, song ngữ, âm nhạc | PHẦN 31 (Ngôn ngữ và âm nhạc theo tuổi) |
+| Chậm nói, nói lắp, ngọng, không nghe đọc sách | PHẦN 32 (Tình huống ngôn ngữ) |
 
 ## Luật riêng
 - Có dấu hiệu chậm nói thì câu đầu tiên là **đi khám và đo thính lực**, rồi mới tới việc ở nhà.
@@ -1410,11 +1758,11 @@ An toàn
 - Không chép lời bài hát có bản quyền. Đồng dao dân gian thì được.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 48 (Nguồn: Ngôn ngữ và âm nhạc).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 53 (Nguồn: Ngôn ngữ và âm nhạc).
 
 ---
 
-# PHẦN 26: Ngôn ngữ và âm nhạc theo tuổi
+# PHẦN 31: Ngôn ngữ và âm nhạc theo tuổi
 
 **Mục lục:** Bốn nhịp dùng cho mọi tuổi · Theo tuổi · Đọc sách · Hai thứ tiếng · Tiếng vùng miền · Âm nhạc
 
@@ -1454,7 +1802,7 @@ Có ích khi con được **chơi cùng**. Thử nghiệm ngẫu nhiên với 39
 
 ---
 
-# PHẦN 27: Tình huống ngôn ngữ
+# PHẦN 32: Tình huống ngôn ngữ
 
 **Mục lục:** "Bé chậm nói quá" · Con chỉ xem video tiếng Anh, nói tiếng Anh một mình · Nói lắp · Nói ngọng · Con không chịu ngồi nghe đọc sách · Con không thích học đàn · Con nói tục
 
@@ -1488,7 +1836,7 @@ Không cười, không nổi giận. "Từ đó làm người khác khó chịu.
 
 ---
 
-# PHẦN 28: Cảm xúc và kỷ luật
+# PHẦN 33: Cảm xúc và kỷ luật
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1498,8 +1846,8 @@ Không cười, không nổi giận. "Từ đó làm người khác khó chịu.
 
 | Việc | Đọc |
 |---|---|
-| Làm gì theo tuổi, tự chủ, thang trả quyền | PHẦN 29 (Cảm xúc và kỷ luật theo tuổi) |
-| Đang gặp một chuyện cụ thể | PHẦN 30 (Tình huống cảm xúc và kỷ luật) |
+| Làm gì theo tuổi, tự chủ, thang trả quyền | PHẦN 34 (Cảm xúc và kỷ luật theo tuổi) |
+| Đang gặp một chuyện cụ thể | PHẦN 35 (Tình huống cảm xúc và kỷ luật) |
 
 ## Luật riêng
 - Đưa ít nhất một câu nói mẫu dùng được ngay.
@@ -1509,11 +1857,11 @@ Không cười, không nổi giận. "Từ đó làm người khác khó chịu.
 - Có dấu hiệu tự hại, muốn chết, bị xâm hại: ưu tiên an toàn, ở cạnh con, 115 hoặc 111, không bàn kỷ luật.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 43 (Nguồn: Cảm xúc và kỷ luật).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 48 (Nguồn: Cảm xúc và kỷ luật).
 
 ---
 
-# PHẦN 29: Cảm xúc và kỷ luật theo tuổi
+# PHẦN 34: Cảm xúc và kỷ luật theo tuổi
 
 **Mục lục:** Thứ tự luôn đúng · Tự chủ trước, tự lập sau · 0–12 tháng · 1–3 tuổi · 3–6 tuổi · 6–12 tuổi · 12–18 tuổi · Thang trả quyền
 
@@ -1578,7 +1926,7 @@ Khung của người soạn, không phải chuẩn y tế. Đường phố nguy 
 
 ---
 
-# PHẦN 30: Tình huống cảm xúc và kỷ luật
+# PHẦN 35: Tình huống cảm xúc và kỷ luật
 
 **Mục lục:** Ăn vạ: 5 bước · Bỏ bỉm · Lỡ đánh, lỡ quát con · Con nói "con ghét ba" · Con không nghe lời · Hai anh em đánh nhau · Con ghen với em · Con nhút nhát, chậm quen · Con bị bắt nạt · Con bắt nạt bạn · Con lấy đồ, nói dối · Nghi con bị xâm hại · Khi phải tìm người giúp
 
@@ -1636,7 +1984,7 @@ Trên 2 tuần buồn, cáu, bỏ thứ từng thích, mất ngủ, sụt học,
 
 ---
 
-# PHẦN 31: Cha mẹ và người chăm
+# PHẦN 36: Cha mẹ và người chăm
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1646,9 +1994,9 @@ Trên 2 tuần buồn, cáu, bỏ thứ từng thích, mất ngủ, sụt học,
 
 | Việc | Đọc |
 |---|---|
-| Việc của cha, chia ca, vợ sau sinh, tình thương, giấy tờ | PHẦN 33 (Cha và mẹ theo giai đoạn) |
-| Ông bà, người giữ trẻ, anh chị, cô giáo, khách; trang in gửi họ | PHẦN 32 (Ông bà và người xung quanh) |
-| Một chuyện đang xảy ra giữa người lớn | PHẦN 34 (Tình huống của cha mẹ) |
+| Việc của cha, chia ca, vợ sau sinh, tình thương, giấy tờ | PHẦN 38 (Cha và mẹ theo giai đoạn) |
+| Ông bà, người giữ trẻ, anh chị, cô giáo, khách; trang in gửi họ | PHẦN 37 (Ông bà và người xung quanh) |
+| Một chuyện đang xảy ra giữa người lớn | PHẦN 39 (Tình huống của cha mẹ) |
 
 ## Luật riêng
 - Cha không phải "người phụ". Trừ cho bú trực tiếp, cha làm được hết.
@@ -1658,11 +2006,11 @@ Trên 2 tuần buồn, cáu, bỏ thứ từng thích, mất ngủ, sụt học,
 - Chế độ bảo hiểm đổi theo luật: nhắc xác nhận với cơ quan bảo hiểm.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 44 (Nguồn: Cha mẹ và người chăm).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 49 (Nguồn: Cha mẹ và người chăm).
 
 ---
 
-# PHẦN 32: Ông bà và người xung quanh
+# PHẦN 37: Ông bà và người xung quanh
 
 **Mục lục:** Ba điều ai chăm bé cũng phải giống nhau · Trang cho ông bà · Nói với ông bà · Người giúp việc, người giữ trẻ · Anh chị của bé · Nhà trẻ, cô giáo · Họ hàng, khách, hàng xóm
 
@@ -1730,7 +2078,7 @@ AAP khuyên tối đa 3 bé một cô ở 12 tháng, 4 bé một cô ở 13–35
 
 ---
 
-# PHẦN 33: Cha và mẹ theo giai đoạn
+# PHẦN 38: Cha và mẹ theo giai đoạn
 
 **Mục lục:** Việc của người cha · Lịch chia ca mẫu · Chăm vợ sau sinh · Tâm lý sau sinh · Thể hiện tình thương · Vợ chồng · Cha hoặc mẹ nuôi con một mình · Giấy tờ và quyền lợi ở Việt Nam
 
@@ -1826,7 +2174,7 @@ Kiểm tra lại trên Cổng Dịch vụ công và với cơ quan bảo hiểm 
 
 ---
 
-# PHẦN 34: Tình huống của cha mẹ
+# PHẦN 39: Tình huống của cha mẹ
 
 **Mục lục:** Vợ mới sinh hay khóc · Tôi là cha, tôi thấy mình không yêu con · Tôi sắp phát điên · Vợ chồng cãi nhau vì con · Vợ bảo tôi không giúp gì · Đi làm xa, về muộn · Mẹ chồng, nàng dâu · Trọng con trai · Tiền
 
@@ -1860,7 +2208,7 @@ Cộng các khoản ba tháng đầu: tã, sữa nếu dùng, tiêm dịch vụ,
 
 ---
 
-# PHẦN 35: Môi trường và đồ vật
+# PHẦN 40: Môi trường và đồ vật
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1870,22 +2218,22 @@ Cộng các khoản ba tháng đầu: tã, sữa nếu dùng, tiêm dịch vụ,
 
 | Việc | Đọc |
 |---|---|
-| Tai nạn theo tuổi, tám vùng, đồ cần mua, bảng kiểm nhà, màn hình | PHẦN 36 (Nhà và đồ vật theo tuổi) |
-| Nhà chật, muỗi, khói thuốc, ồn, xe máy, về quê | PHẦN 37 (Tình huống về nhà cửa, đồ đạc) |
+| Tai nạn theo tuổi, tám vùng, đồ cần mua, bảng kiểm nhà, màn hình | PHẦN 41 (Nhà và đồ vật theo tuổi) |
+| Nhà chật, muỗi, khói thuốc, ồn, xe máy, về quê | PHẦN 42 (Tình huống về nhà cửa, đồ đạc) |
 
 ## Luật riêng
 - Ít mà đúng: an toàn trước, yên tĩnh, vài món đồ thật, có sách.
-- Phòng tai nạn ở đây; đã xảy ra thì chuyển ngay PHẦN 11 (Sức khỏe của con).
+- Phòng tai nạn ở đây; đã xảy ra thì chuyển ngay PHẦN 16 (Sức khỏe của con).
 - Không quảng cáo thương hiệu. Nêu tiêu chí chọn.
 - Đưa cách hợp nhà chật, ít tiền trước.
 - Nước: luôn nhắc khi bé từ lúc biết bò tới 5 tuổi.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 47 (Nguồn: Môi trường và đồ vật).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 52 (Nguồn: Môi trường và đồ vật).
 
 ---
 
-# PHẦN 36: Nhà và đồ vật theo tuổi
+# PHẦN 41: Nhà và đồ vật theo tuổi
 
 **Mục lục:** Tai nạn cần phòng theo tuổi · Tám vùng quanh bé · Màn hình dưới 6 tuổi · Mua gì cho bé sơ sinh · Kiểm nhà trước khi bé biết bò · Góc cho trẻ 1–12 tuổi · Ra ngoài
 
@@ -1945,7 +2293,7 @@ Mũ, bóng râm, nước. Tránh 10–15 giờ. Bé dưới 6 tháng tránh nắ
 
 ---
 
-# PHẦN 37: Tình huống về nhà cửa, đồ đạc
+# PHẦN 42: Tình huống về nhà cửa, đồ đạc
 
 **Mục lục:** Nhà chật, ở trọ, chung với ông bà · Muỗi · Người nhà hút thuốc · Hàng xóm hát karaoke, công trình ồn · Điều hòa, nóng, lạnh · Chó, mèo · Được tặng quá nhiều đồ chơi · Chở con bằng xe máy · Về quê · Lũ, mất điện
 
@@ -1987,7 +2335,7 @@ Kiểm ngay ao, mương, giếng, lu nước, chó lạ, thuốc trừ sâu. Ch�
 
 ---
 
-# PHẦN 38: Học tập
+# PHẦN 43: Học tập
 
 ## Trước khi trả lời
 1. Xét danh sách phải đi viện trong PHẦN 0. Không mở được thì tối thiểu nhớ: dưới 28 ngày từ 37,5°C hoặc dưới 35,5°C, dưới 3 tháng từ 38°C, khó thở, tím, co giật, lơ mơ, bỏ bú, nôn xanh hoặc có máu, tiểu rất ít là **đi viện ngay**.
@@ -1997,8 +2345,8 @@ Kiểm ngay ao, mương, giếng, lu nước, chó lạ, thuốc trừ sâu. Ch�
 
 | Việc | Đọc |
 |---|---|
-| Theo tuổi, cách học, học thêm, luật dùng máy, tiền, hướng nghiệp | PHẦN 39 (Học tập theo tuổi) |
-| Không làm bài, điểm kém, nghiện máy, bị dọa trên mạng, áp lực thi | PHẦN 40 (Tình huống học tập) |
+| Theo tuổi, cách học, học thêm, luật dùng máy, tiền, hướng nghiệp | PHẦN 44 (Học tập theo tuổi) |
+| Không làm bài, điểm kém, nghiện máy, bị dọa trên mạng, áp lực thi | PHẦN 45 (Tình huống học tập) |
 
 ## Luật riêng
 - Nền trước, chữ sau. Ngủ và vận động đi trước học thêm.
@@ -2007,11 +2355,11 @@ Kiểm ngay ao, mương, giếng, lu nước, chó lạ, thuốc trừ sâu. Ch�
 - Con nói không muốn sống: dừng chuyện học, an toàn trước.
 
 ## Cách trả lời
-Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 46 (Nguồn: Học tập).
+Một màn hình: **làm ngay** (1–3 việc), **vì sao** (một, hai câu), **đi khám khi**. Không đưa liều thuốc theo trí nhớ, không chẩn đoán. Người dùng hỏi nguồn thì mở PHẦN 51 (Nguồn: Học tập).
 
 ---
 
-# PHẦN 39: Học tập theo tuổi
+# PHẦN 44: Học tập theo tuổi
 
 **Mục lục:** Trước lớp 1 · Khung chung · 6–11 tuổi · Cách học có bằng chứng · Học thêm · Điện thoại và mạng · Tiền và việc nhà · Hướng nghiệp 14–18 tuổi
 
@@ -2069,7 +2417,7 @@ Ba cột: con làm lâu không chán, con làm tốt hơn bạn cùng tuổi, x�
 
 ---
 
-# PHẦN 40: Tình huống học tập
+# PHẦN 45: Tình huống học tập
 
 **Mục lục:** Có nên cho học chữ trước lớp 1 · Con không chịu làm bài · Con bị điểm kém · Con đọc viết rất khó, rất hiếu động · Con nghiện điện thoại, game · Con bị dọa phát tán ảnh · Con dùng AI làm bài hộ · Con muốn bỏ học thêm, bỏ môn · Áp lực thi · Chọn trường
 
@@ -2116,11 +2464,11 @@ Ba thứ xem tại chỗ: cô nói với trẻ thế nào, giờ ra chơi, cách
 
 ---
 
-# PHẦN 41: Danh mục nguồn
+# PHẦN 46: Danh mục nguồn
 
-Rà soát ngày 22/12/2026. Người tổng hợp: Nguyễn Ngọc Tiên Tiến (tientien.me), với sự hỗ trợ của AI Claude. **Chưa có bác sĩ nhi thẩm định.** Bộ này không thay lời khám của bác sĩ.
+Rà soát ngày 22/12/2026. Người tổng hợp: Nguyễn Ngọc Tiên Tiến (tientien.me), với sự hỗ trợ của AI Claude. **Chưa có bác sĩ nhi hay bác sĩ sản thẩm định.** Bộ này không thay lời khám của bác sĩ.
 
-**Mục lục:** Cách chọn nguồn · Y tế: cơ quan và bệnh viện · Tổng hợp nhiều nghiên cứu · Một nghiên cứu, dùng thận trọng · Pháp luật và số liệu Việt Nam · Các nước và giáo dục · Phần chưa đủ nguồn
+**Mục lục:** Cách chọn nguồn · Y tế: cơ quan và bệnh viện · Tổng hợp nhiều nghiên cứu · Một nghiên cứu, dùng thận trọng · Pháp luật và số liệu Việt Nam · Các nước và giáo dục · Thai kỳ · Phần chưa đủ nguồn
 
 ## Cách chọn nguồn
 | Hạng | Là gì | Dùng cho |
@@ -2239,6 +2587,37 @@ Thứ tự ưu tiên khi nguồn khác nhau: Bộ Y tế và bác sĩ đang khá
 | N109 | B | Nakatsubo, Ueda, Kayama, Early Childhood Educ J | [Why don’t Japanese early childhood educators intervene in children’s physical fights?](https://link.springer.com/article/10.1007/s10643-021-01184-3) | 2022 | Nhật | Tóm tắt |
 | N110 | C | Fatherly | [Kiểm chứng sách Wonder Weeks](https://www.fatherly.com/love-money/the-wonder-weeks-child-development-fact-check/) | trang web, xem 12/2026 | Wonder Weeks | Đã mở |
 
+## Thai kỳ
+| Mã | Hạng | Tác giả, tổ chức | Tài liệu | Năm | Dùng cho | Đọc |
+|---|---|---|---|---|---|---|
+| N120 | A | WHO | [Recommendations on antenatal care for a positive pregnancy experience](https://www.who.int/publications/i/item/9789241549912) | 2016 | Lịch 8 lần khám, siêu âm sớm, sắt và axit folic | Tóm tắt |
+| N121 | A | CDC (Mỹ) | [Urgent maternal warning signs (Hear Her)](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) | 2024 | Dấu hiệu nguy hiểm khi mang thai | Đã mở |
+| N122 | A | Bệnh viện Từ Dũ | [Những dấu hiệu nguy hiểm trong thai kỳ; Đi sanh tại bệnh viện; lịch tiêm uốn ván](https://www.tudu.com.vn/vn/y-hoc-thuong-thuc/suc-khoe-phu-nu/lam-me-an-toan/cham-soc-ba-me-mang-thai/nhung-dau-hieu-nguy-hiem-trong-thai-ky-14582/) | trang web, xem 12/2026 | Dấu hiệu nguy hiểm, vỡ ối, chuyển dạ, uốn ván | Tóm tắt |
+| N123 | A | Bệnh viện Vinmec và Bệnh viện Tâm Anh | [Lịch khám thai định kỳ](https://tamanhhospital.vn/lich-di-kham-thai-dinh-ky-cho-bau/) | trang web, xem 12/2026 | Mốc 11–13 tuần 6 ngày, 20–24 tuần | Tóm tắt |
+| N124 | A | Bộ Y tế | [Quyết định 1470/QĐ-BYT, sàng lọc và quản lý đái tháo đường thai kỳ](https://ttcsskss.khanhhoa.gov.vn/Portals/0/DAI%20THAO%20DUNG%20THAI%20K%20%20Trung%20tam%20CSSKSS%20KH.pdf) | 2024 | Tiểu đường thai kỳ (bản trình bày của Trung tâm CSSKSS Khánh Hòa) | Tóm tắt |
+| N125 | A | Bộ Y tế | [Thông tư quy định danh mục bệnh bẩm sinh cần sàng lọc trước sinh và sơ sinh, hiệu lực 01/07/2026](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf) | 2026 | Sàng lọc | Đã mở |
+| N126 | C | LuatVietnam, dẫn Nghị định 168/2026/NĐ-CP | [Phụ nữ mang thai được khám sàng lọc 4 nhóm bệnh; hỗ trợ tối đa 900.000 đồng](https://luatvietnam.vn/tin-van-ban-moi/phu-nu-mang-thai-duoc-kham-sang-loc-truoc-sinh-4-nhom-benh-co-ban-tu-01-7-2026-186-109747-article.html) | 2026 | Hỗ trợ chi phí sàng lọc | Tóm tắt |
+| N127 | A | Tiêm chủng mở rộng quốc gia; NHS (Anh) | [Vắc xin uốn ván](https://tiemchungmorong.vn/news/in-country-news/tiem-vac-xin-uon-van-bao-ve-me-va-tre-ngay-tu-khi-chao-doi) và [Vaccinations in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/vaccinations/) | duyệt 01/2023 (NHS) | Tiêm khi mang thai | Đã mở |
+| N128 | A | NHS (Anh) | [Vitamins, supplements and nutrition in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/) | duyệt 09/2023 | Axit folic, vitamin | Đã mở |
+| N129 | A | NHS (Anh) | [Foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) | duyệt 06/2026 | Ăn uống, caffeine, rượu | Đã mở |
+| N130 | A | NHS (Anh) | [Medicines in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/medicines/) | duyệt 11/2026 | Thuốc | Đã mở |
+| N131 | A | FDA (Mỹ) | [Avoid use of NSAIDs in pregnancy at 20 weeks or later](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) | 2020 | Ibuprofen và thuốc cùng nhóm | Tóm tắt |
+| N132 | A | NHS (Anh) | [Exercise in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/exercise/) | duyệt 09/2026 | Vận động | Đã mở |
+| N133 | A | NHS (Anh) | [Tiredness and sleep problems](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/tiredness/) | duyệt 03/2024 | Nằm nghiêng từ tuần 28 | Đã mở |
+| N134 | A | NHS (Anh) | [Infections in pregnancy that may affect your baby](https://www.nhs.uk/pregnancy/keeping-well/infections-that-may-affect-your-baby/) | duyệt 04/2024 | Tránh nhiễm bệnh | Đã mở |
+| N135 | A | NHS (Anh) | [Stop smoking in pregnancy; Planning your pregnancy](https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/) | duyệt 01/2023 và 06/2026 | Khói thuốc; [chuẩn bị có thai](https://www.nhs.uk/pregnancy/trying-for-a-baby/planning-your-pregnancy/) | Đã mở |
+| N136 | A | NHS (Anh) | [Vomiting and morning sickness](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/) | duyệt 04/2024 | Nghén | Đã mở |
+| N137 | A | NHS (Anh) | [Vaginal bleeding](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vaginal-bleeding/) | duyệt 02/2026 | Ra máu | Đã mở |
+| N138 | A | NHS (Anh) | [Ectopic pregnancy; Week-by-week guide](https://www.nhs.uk/conditions/ectopic-pregnancy/) | duyệt 08/2022; sửa 12/2026 | Thai ngoài tử cung; [chiều dài thai](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/) | Đã mở |
+| N139 | C | Thư viện Pháp luật, dẫn Điều 51 Luật BHXH 2024 | [Lao động nữ được nghỉ mấy ngày khi đi khám thai](https://thuvienphapluat.vn/lao-dong-tien-luong/lao-dong-nu-duoc-nghi-may-ngay-khi-di-kham-thai-8998.html) | trang web, xem 12/2026 | Nghỉ khám thai | Tóm tắt |
+| N140 | C | Thư viện Pháp luật, dẫn Điều 137, 139 Bộ luật Lao động | [Lao động nữ mang thai được hưởng những quyền lợi gì](https://thuvienphapluat.vn/lao-dong-tien-luong/lao-dong-nu-mang-thai-duoc-huong-nhung-quyen-loi-gi-7984.html) | trang web, xem 12/2026 | Làm đêm, việc nặng, nghỉ trước sinh | Tóm tắt |
+| N141 | A | NHS (Anh) | [Your baby’s movements](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/) | duyệt 07/2024 | Thai máy | Đã mở |
+| N142 | A | NHS (Anh) | [Pre-eclampsia: symptoms](https://www.nhs.uk/conditions/pre-eclampsia/symptoms/) | duyệt 09/2021 | Tiền sản giật | Đã mở |
+| N143 | A | NHS (Anh) | [Signs that labour has begun](https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/) | duyệt 11/2023 | Chuyển dạ | Đã mở |
+| N144 | A | WHO | [Perinatal mental health](https://www.who.int/teams/mental-health-and-substance-use/promotion-prevention/perinatal-mental-health) | trang web, xem 12/2026 | Tâm lý khi mang thai | Tóm tắt |
+| N145 | A | WHO | [Every woman’s right to a companion of choice during childbirth](https://www.who.int/news/item/09-09-2020-every-woman-s-right-to-a-companion-of-choice-during-childbirth) | 2020 | Người đồng hành khi sinh | Tóm tắt |
+| N146 | A | NHS (Anh) | [Pack your bag for labour](https://www.nhs.uk/pregnancy/labour-and-birth/preparing-for-the-birth/pack-your-bag-for-labour/) | sửa 12/2026 | Giỏ đồ | Đã mở |
+
 ## Phần chưa đủ nguồn
 Những dòng dưới đây là hướng dẫn nhi khoa phổ biến nhưng **lần này chưa mở lại nguồn gốc**, hoặc là gợi ý của người soạn. AI phải nói rõ điều đó và khuyên hỏi bác sĩ khi người dùng dựa vào để quyết định.
 
@@ -2251,6 +2630,7 @@ Những dòng dưới đây là hướng dẫn nhi khoa phổ biến nhưng **l�
 | Điều kiêng khem: nằm than, đắp rốn, nhỏ mắt | Phổ biến, chưa mở nguồn |
 | Ba cách tập ngủ sau 6 tháng, hoảng sợ đêm, bỏ bỉm, răng | Phổ biến, chưa mở nguồn |
 | Song ngữ, nói lắp, nói ngọng | Phổ biến, chưa mở nguồn |
+| Thai kỳ: quan hệ, sinh rơi, cách chọn nơi sinh, lời nói mẫu, dòng "Gắn kết" | Phổ biến hoặc người soạn gợi ý, chưa mở nguồn |
 | Thẻ theo tuổi, trò chơi, câu nói mẫu, thang trả quyền, trang gửi ông bà | Người soạn tổng hợp |
 | Cách xử lý ăn vạ, bắt nạt, nghiện máy, bị dọa trên mạng | Người soạn tổng hợp từ hướng dẫn phổ biến |
 
@@ -2261,9 +2641,9 @@ Nguyễn Ngọc Tiên Tiến, Founder PEACH Consulting & AAU Academy. Giới thi
 
 ---
 
-# PHẦN 42: Nguồn: Ăn uống
+# PHẦN 47: Nguồn: Ăn uống
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2277,9 +2657,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 43: Nguồn: Cảm xúc và kỷ luật
+# PHẦN 48: Nguồn: Cảm xúc và kỷ luật
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2290,9 +2670,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 44: Nguồn: Cha mẹ và người chăm
+# PHẦN 49: Nguồn: Cha mẹ và người chăm
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2309,9 +2689,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 45: Nguồn: Giác quan và chơi
+# PHẦN 50: Nguồn: Giác quan và chơi
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2327,9 +2707,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 46: Nguồn: Học tập
+# PHẦN 51: Nguồn: Học tập
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2343,9 +2723,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 47: Nguồn: Môi trường và đồ vật
+# PHẦN 52: Nguồn: Môi trường và đồ vật
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2364,9 +2744,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 48: Nguồn: Ngôn ngữ và âm nhạc
+# PHẦN 53: Nguồn: Ngôn ngữ và âm nhạc
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2379,9 +2759,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 49: Nguồn: Ngủ và nghỉ
+# PHẦN 54: Nguồn: Ngủ và nghỉ
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2395,9 +2775,9 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 
 ---
 
-# PHẦN 50: Nguồn: Sức khỏe của con
+# PHẦN 55: Nguồn: Sức khỏe của con
 
-Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 41 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
 
 | Mã | Hạng | Nguồn | Dùng ở mục |
 |---|---|---|---|
@@ -2422,3 +2802,41 @@ Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PH
 | N21 | A | AAFP, [Dậy thì sớm và muộn: khi nào cần khám](https://www.aafp.org/afp/2017/1101/p590-s1.html) | Dậy thì |
 | N90 | A | Bộ Y tế, [Thông tư 13/2026/TT-BYT quy định về hoạt động tiêm chủng, hiệu lực 01/07/2026](https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-13-2026-TT-BYT-hoat-dong-tiem-chung-705873.aspx) | Tiêm chủng ở Việt Nam |
 | N91 | C | Nhà thuốc Long Châu, dẫn lịch tiêm chủng mở rộng, [Lịch tiêm theo tháng tuổi](https://nhathuoclongchau.com.vn/bai-viet/lich-tiem-chung-mo-rong-cho-tre-em-huong-dan-day-du-cho-phu-huynh.html) | Tiêm chủng ở Việt Nam |
+
+---
+
+# PHẦN 56: Nguồn: thai kỳ
+
+Danh mục đầy đủ, cách chọn nguồn và phần chưa đủ nguồn: PHẦN 46 (Danh mục nguồn). Mục nào không có trong bảng là gợi ý tổng hợp của người soạn.
+
+| Mã | Hạng | Nguồn | Dùng ở |
+|---|---|---|---|
+| N01 | A | WHO, [Recommendations on maternal and newborn care for a positive postnatal experience](https://www.who.int/publications/i/item/9789240045989) | di-sinh |
+| N20 | A | CDC (Mỹ), [Urgent maternal warning signs (Hear Her)](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) | di-sinh |
+| N120 | A | WHO, [Recommendations on antenatal care for a positive pregnancy experience](https://www.who.int/publications/i/item/9789241549912) | kham-va-song, the-thai-ky, tinh-huong |
+| N121 | A | CDC (Mỹ), [Urgent maternal warning signs (Hear Her)](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) | kham-va-song, the-thai-ky, tinh-huong |
+| N122 | A | Bệnh viện Từ Dũ, [Những dấu hiệu nguy hiểm trong thai kỳ; Đi sanh tại bệnh viện; lịch tiêm uốn ván](https://www.tudu.com.vn/vn/y-hoc-thuong-thuc/suc-khoe-phu-nu/lam-me-an-toan/cham-soc-ba-me-mang-thai/nhung-dau-hieu-nguy-hiem-trong-thai-ky-14582/) | di-sinh, kham-va-song, the-thai-ky, tinh-huong |
+| N123 | A | Bệnh viện Vinmec và Bệnh viện Tâm Anh, [Lịch khám thai định kỳ](https://tamanhhospital.vn/lich-di-kham-thai-dinh-ky-cho-bau/) | kham-va-song |
+| N124 | A | Bộ Y tế, [Quyết định 1470/QĐ-BYT, sàng lọc và quản lý đái tháo đường thai kỳ](https://ttcsskss.khanhhoa.gov.vn/Portals/0/DAI%20THAO%20DUNG%20THAI%20K%20%20Trung%20tam%20CSSKSS%20KH.pdf) | kham-va-song, the-thai-ky, tinh-huong |
+| N125 | A | Bộ Y tế, [Thông tư quy định danh mục bệnh bẩm sinh cần sàng lọc trước sinh và sơ sinh, hiệu lực 01/07/2026](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf) | kham-va-song, the-thai-ky |
+| N126 | C | LuatVietnam, dẫn Nghị định 168/2026/NĐ-CP, [Phụ nữ mang thai được khám sàng lọc 4 nhóm bệnh; hỗ trợ tối đa 900.000 đồng](https://luatvietnam.vn/tin-van-ban-moi/phu-nu-mang-thai-duoc-kham-sang-loc-truoc-sinh-4-nhom-benh-co-ban-tu-01-7-2026-186-109747-article.html) | kham-va-song, the-thai-ky |
+| N127 | A | Tiêm chủng mở rộng quốc gia; NHS (Anh), [Vắc xin uốn ván](https://tiemchungmorong.vn/news/in-country-news/tiem-vac-xin-uon-van-bao-ve-me-va-tre-ngay-tu-khi-chao-doi) và [Vaccinations in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/vaccinations/) | kham-va-song |
+| N128 | A | NHS (Anh), [Vitamins, supplements and nutrition in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/) | kham-va-song, the-thai-ky |
+| N129 | A | NHS (Anh), [Foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) | kham-va-song, the-thai-ky, tinh-huong |
+| N130 | A | NHS (Anh), [Medicines in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/medicines/) | kham-va-song, the-thai-ky, tinh-huong |
+| N131 | A | FDA (Mỹ), [Avoid use of NSAIDs in pregnancy at 20 weeks or later](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) | kham-va-song, the-thai-ky, tinh-huong |
+| N132 | A | NHS (Anh), [Exercise in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/exercise/) | kham-va-song, the-thai-ky, tinh-huong |
+| N133 | A | NHS (Anh), [Tiredness and sleep problems](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/tiredness/) | kham-va-song, the-thai-ky |
+| N134 | A | NHS (Anh), [Infections in pregnancy that may affect your baby](https://www.nhs.uk/pregnancy/keeping-well/infections-that-may-affect-your-baby/) | kham-va-song, the-thai-ky |
+| N135 | A | NHS (Anh), [Stop smoking in pregnancy; Planning your pregnancy](https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/) | kham-va-song, the-thai-ky |
+| N136 | A | NHS (Anh), [Vomiting and morning sickness](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/) | the-thai-ky, tinh-huong |
+| N137 | A | NHS (Anh), [Vaginal bleeding](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vaginal-bleeding/) | the-thai-ky, tinh-huong |
+| N138 | A | NHS (Anh), [Ectopic pregnancy; Week-by-week guide](https://www.nhs.uk/conditions/ectopic-pregnancy/) | the-thai-ky, tinh-huong |
+| N139 | C | Thư viện Pháp luật, dẫn Điều 51 Luật BHXH 2024, [Lao động nữ được nghỉ mấy ngày khi đi khám thai](https://thuvienphapluat.vn/lao-dong-tien-luong/lao-dong-nu-duoc-nghi-may-ngay-khi-di-kham-thai-8998.html) | kham-va-song |
+| N140 | C | Thư viện Pháp luật, dẫn Điều 137, 139 Bộ luật Lao động, [Lao động nữ mang thai được hưởng những quyền lợi gì](https://thuvienphapluat.vn/lao-dong-tien-luong/lao-dong-nu-mang-thai-duoc-huong-nhung-quyen-loi-gi-7984.html) | kham-va-song |
+| N141 | A | NHS (Anh), [Your baby’s movements](https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/) | the-thai-ky, tinh-huong |
+| N142 | A | NHS (Anh), [Pre-eclampsia: symptoms](https://www.nhs.uk/conditions/pre-eclampsia/symptoms/) | tinh-huong |
+| N143 | A | NHS (Anh), [Signs that labour has begun](https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/) | di-sinh, tinh-huong |
+| N144 | A | WHO, [Perinatal mental health](https://www.who.int/teams/mental-health-and-substance-use/promotion-prevention/perinatal-mental-health) | tinh-huong |
+| N145 | A | WHO, [Every woman’s right to a companion of choice during childbirth](https://www.who.int/news/item/09-09-2020-every-woman-s-right-to-a-companion-of-choice-during-childbirth) | di-sinh |
+| N146 | A | NHS (Anh), [Pack your bag for labour](https://www.nhs.uk/pregnancy/labour-and-birth/preparing-for-the-birth/pack-your-bag-for-labour/) | di-sinh |

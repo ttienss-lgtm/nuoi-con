@@ -1,9 +1,10 @@
 """Tính tuổi và thẻ cần mở.
 
 Dùng: python3 the-tuoi.py 2026-12-15 [--du-sinh 2027-01-10] [--hom-nay 2027-02-01]
+Đang mang thai: python3 the-tuoi.py --thai-du-sinh 2027-06-01   hoặc   --kinh-cuoi 2026-08-25
 """
 import argparse
-from datetime import date
+from datetime import date, timedelta
 
 
 def thang_tron(sinh, nay):
@@ -31,12 +32,30 @@ def the(sinh, nay):
     return "Đã đủ 18 tuổi, không còn thẻ"
 
 
+def the_thai(ngay):
+    t = ngay // 7
+    if t < 4: return "Chuẩn bị có thai"
+    for a, b in [(4, 8), (9, 13), (14, 17), (18, 22), (23, 27), (28, 31), (32, 35), (36, 38)]:
+        if t <= b: return f"Tuần {a}–{b}"
+    return "Tuần 39 trở đi"
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("ngay_sinh", type=date.fromisoformat)
+    p.add_argument("ngay_sinh", type=date.fromisoformat, nargs="?")
+    p.add_argument("--thai-du-sinh", type=date.fromisoformat)
+    p.add_argument("--kinh-cuoi", type=date.fromisoformat)
     p.add_argument("--du-sinh", type=date.fromisoformat)
     p.add_argument("--hom-nay", type=date.fromisoformat, default=date.today())
     a = p.parse_args()
+    if a.thai_du_sinh or a.kinh_cuoi:
+        kc = a.kinh_cuoi or a.thai_du_sinh - timedelta(days=280)
+        n = (a.hom_nay - kc).days
+        if not 0 <= n <= 308: p.error("ngày không khớp một thai kỳ, xem lại")
+        print(f"Tuổi thai: {n // 7} tuần {n % 7} ngày, dự sinh {kc + timedelta(days=280)}")
+        print("Thẻ:", the_thai(n), "trong the-thai-ky.md")
+        raise SystemExit
+    if not a.ngay_sinh: p.error("cần ngày sinh, hoặc --thai-du-sinh, --kinh-cuoi")
     if a.hom_nay < a.ngay_sinh:
         p.error("ngày sinh nằm sau hôm nay")
     print(f"Tuổi thật: {thang_tron(a.ngay_sinh, a.hom_nay)} tháng tròn, {(a.hom_nay - a.ngay_sinh).days} ngày")
