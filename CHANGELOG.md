@@ -1,5 +1,8 @@
 # Nhật ký thay đổi
 
+## 2.0.3 – 22/12/2026
+- Thêm liên kết giới thiệu tác giả tientien.me.
+
 ## 2.0.2 – 22/12/2026
 - Ghi đủ tên và chức danh tác giả. Nội dung chăm con không đổi.
 

@@ -1,9 +1,10 @@
 {
   "name": "nuoi-con",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Bộ skill nuôi dạy con: 1 skill mẹ, 9 skill con, 41 thẻ tuổi",
   "author": {
-    "name": "Nguyễn Ngọc Tiên Tiến, Founder PEACH Consulting & AAU Academy"
+    "name": "Nguyễn Ngọc Tiên Tiến, Founder PEACH Consulting & AAU Academy",
+    "url": "https://tientien.me"
   },
   "license": "CC-BY-4.0"
 }

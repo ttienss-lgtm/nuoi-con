@@ -2,7 +2,7 @@
 
 Bộ skill nuôi dạy con cho cha mẹ Việt, từ sơ sinh đến 18 tuổi: 1 skill mẹ, 9 skill con, 41 thẻ tuổi, kho trò chơi.
 
-**Tác giả:** Nguyễn Ngọc Tiên Tiến, Founder [PEACH Consulting](https://peach.vn/) & [AAU Academy](https://aau.vn/)
+**Tác giả:** [Nguyễn Ngọc Tiên Tiến](https://tientien.me), Founder [PEACH Consulting](https://peach.vn/) & [AAU Academy](https://aau.vn/). Tìm hiểu thêm về tác giả: **[tientien.me](https://tientien.me)**
 
 ## Cài trong 3 phút (ứng dụng Claude)
 
@@ -49,11 +49,11 @@ Không đưa thông tin thật của bé vào repo hoặc Issue. Mức chắc ch
 
 ## Giấy phép
 
-© 2026 Nguyễn Ngọc Tiên Tiến, Founder PEACH Consulting & AAU Academy. Phát hành theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.vi).
+© 2026 [Nguyễn Ngọc Tiên Tiến](https://tientien.me), Founder PEACH Consulting & AAU Academy. Phát hành theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.vi).
 
 Bạn được dùng, chép, sửa, dịch và chia sẻ lại, kể cả cho mục đích kinh doanh, miễn là:
 
-- Ghi nguồn: "Bộ skill Nuôi con của Nguyễn Ngọc Tiên Tiến, github.com/ttienss-lgtm/nuoi-con, giấy phép CC BY 4.0".
+- Ghi nguồn: "Bộ skill Nuôi con của Nguyễn Ngọc Tiên Tiến (tientien.me), github.com/ttienss-lgtm/nuoi-con, giấy phép CC BY 4.0".
 - Nói rõ nếu bạn đã sửa nội dung, và không làm người khác hiểu rằng tác giả bảo chứng cho bản sửa.
 
 Tài liệu được cung cấp nguyên trạng, không kèm bảo đảm.
