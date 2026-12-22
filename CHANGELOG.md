@@ -1,5 +1,8 @@
 # Nhật ký thay đổi
 
+## 2.0.2 – 22/12/2026
+- Ghi đủ tên và chức danh tác giả. Nội dung chăm con không đổi.
+
 ## 2.0.1 – 22/12/2026
 - Thêm giấy phép CC BY 4.0. Nội dung skill không đổi.
 

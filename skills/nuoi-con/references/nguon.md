@@ -30,3 +30,6 @@ Rà soát 12/2026. Nguồn của từng việc nằm ở `references/nguon.md` t
 | Hàn Quốc, Nhật, Pháp, Mỹ | Báo chí và nghiên cứu mô tả | Tóm tắt |
 
 Các dòng "làm ở nhà Việt", nội dung từng thẻ tuổi, và phần lớn cột "nên lấy, nên tránh" là **tổng hợp của người soạn** [C], không phải hướng dẫn y tế.
+
+## Tác giả và giấy phép
+Nguyễn Ngọc Tiên Tiến, Founder PEACH Consulting & AAU Academy. Giấy phép CC BY 4.0. Bản mới nhất: https://github.com/ttienss-lgtm/nuoi-con
