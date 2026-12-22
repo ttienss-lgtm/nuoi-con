@@ -38,6 +38,7 @@ for sk in sorted((GOC / "skills").iterdir()):
             ghi(G / "con" / con / r, t)
 hong = [f"{f.relative_to(G)}: {l}" for f in G.rglob("*.md") for l in re.findall(r"`((?:con|references|scripts)/[^` ]+|SKILL\.md)", f.read_text()) if not (G / l).exists()]
 if hong: sys.exit("Link hỏng trong gói gộp:\n" + "\n".join(hong))
+shutil.copy(GOC / "LICENSE", G / "LICENSE")
 z = RA / "nuoi-con.skill"
 with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as o:
     for f in sorted(G.rglob("*")):

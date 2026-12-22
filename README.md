@@ -44,3 +44,14 @@ Báo lỗi hoặc góp ý: mở một Issue, kèm nguồn nếu là nội dung y
 **Cập nhật:** đọc `skills/nuoi-con/references/cap-nhat.md` để biết ghi vào đâu.
 **Kiểm:** `python3 scripts/kiem.py`. **Đóng gói tặng:** `python3 scripts/gop-goi.py`, rồi chép `dist/nuoi-con.skill` vào `tai-ve/nuoi-con.zip`.
 Không đưa thông tin thật của bé vào repo hoặc Issue. Mức chắc chắn và nguồn nằm trong tệp `nguon.md` của từng skill.
+
+## Giấy phép
+
+© 2026 Tiên Tiến. Phát hành theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.vi).
+
+Bạn được dùng, chép, sửa, dịch và chia sẻ lại, kể cả cho mục đích kinh doanh, miễn là:
+
+- Ghi nguồn: "Bộ skill Nuôi con của Tiên Tiến, github.com/ttienss-lgtm/nuoi-con, giấy phép CC BY 4.0".
+- Nói rõ nếu bạn đã sửa nội dung, và không làm người khác hiểu rằng tác giả bảo chứng cho bản sửa.
+
+Tài liệu được cung cấp nguyên trạng, không kèm bảo đảm.

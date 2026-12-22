@@ -1,1 +1,9 @@
-{"name": "nuoi-con", "version": "2.0.0", "description": "Bộ skill nuôi dạy con: 1 skill mẹ, 9 skill con, 41 thẻ tuổi", "author": {"name": "Tiên Tiến"}}
+{
+  "name": "nuoi-con",
+  "version": "2.0.1",
+  "description": "Bộ skill nuôi dạy con: 1 skill mẹ, 9 skill con, 41 thẻ tuổi",
+  "author": {
+    "name": "Tiên Tiến"
+  },
+  "license": "CC-BY-4.0"
+}
