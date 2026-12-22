@@ -37,3 +37,5 @@ Gia đình có thể dùng bộ ASQ (0–72 tháng) và M-CHAT-R (16–30 tháng
 Hẹn bác sĩ nhi, kiểm tra **thính lực** khi chậm nói, đề nghị sàng lọc chuẩn hóa. AAP khuyên sàng lọc phát triển chung lúc 9, 18, 30 tháng và sàng lọc tự kỷ lúc 18, 24 tháng. Can thiệp sớm có lợi, kể cả khi sau này bé bắt kịp. Trong lúc chờ: tắt màn hình, tăng chơi và nói qua lại.
 
 Tăng trưởng: xem **hướng của đường cong** trên biểu đồ WHO qua nhiều lần cân đo, đừng nhìn một con số. Cắt ngang hai đường chính hoặc đứng cân: đi khám.
+
+*Nguồn: N23 (bảng mốc), N22 (dấu hiệu cần khám).*

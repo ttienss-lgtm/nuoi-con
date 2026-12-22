@@ -5,10 +5,14 @@
 ## Thứ tự luôn đúng
 **Chơi riêng → nói theo con → gọi tên cảm xúc → khen đúng việc → luật rõ → hậu quả vừa mức.** Đây là trật tự của các chương trình dạy cha mẹ đã thử nghiệm (WHO, UNICEF). Bỏ bốn bước đầu thì hai bước sau hết tác dụng.
 
+*Nguồn: N43*
+
 ## Tự chủ trước, tự lập sau
 Tự chủ: con hiểu lý do, được chọn. Tự lập: con tự làm một mình. Tổng hợp 238 nghiên cứu thấy hỗ trợ tự chủ đi kèm sức khỏe tinh thần tốt hơn, cả ở châu Á [A, mối liên hệ].
 **Nên:** nhìn từ góc của con, cho lựa chọn vừa tuổi, nói lý do của luật, để con nói khác ý mình.
 **Bỏ:** gây tội lỗi, dọa, phạt nặng, rút tình thương ("con hư là mẹ không thương nữa").
+
+*Nguồn: N58*
 
 ## 0–12 tháng
 Không có hư, chỉ có nhu cầu. Đáp lại, ôm, nói chậm. Bé với đồ nguy hiểm: dời đồ, chuyển hướng. Khóc khi xa cha mẹ là gắn bó tốt; khi đi thì chào ngắn, nói lúc nào về, không trốn.
@@ -33,6 +37,8 @@ Não cảm xúc chạy trước não kiềm chế. Bé nói "không" vì đang t
 - **Sửa chữa:** "Con làm gì để bù lại?" quan trọng hơn hình phạt.
 - **Nói dối:** hạ nhiệt trước. "Ba cần biết sự thật để giúp. Nói thật thì mình cùng giải quyết." Rồi vẫn giữ hậu quả vừa mức.
 - **Cha mẹ sai thì xin lỗi:** "Lúc nãy ba quát là sai. Lần sau ba sẽ ra ngoài thở trước." Không thêm chữ "nhưng".
+
+*Nguồn: N39*
 
 ## 12–18 tuổi
 Con xích ra để thành người lớn. Giữ **kết nối trước, kiểm soát sau**.

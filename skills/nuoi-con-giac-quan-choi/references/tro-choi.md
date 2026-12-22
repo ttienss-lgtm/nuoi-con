@@ -7,6 +7,8 @@ Mỗi kỹ năng một trò chơi. Bé càng nhỏ, trò chơi càng là cha m�
 
 Tổng hợp 17 nghiên cứu: chơi có người lớn dẫn nhẹ giúp học toán sớm, hình khối và chuyển đổi việc tốt hơn dạy trực tiếp; kỹ năng khác chưa thấy khác biệt [A].
 
+*Nguồn: N52, N54*
+
 ## 0–6 tháng
 | Trò | Kỹ năng | Cần gì | Cách chơi | Khó hơn |
 |---|---|---|---|---|
@@ -81,6 +83,8 @@ Tổng hợp 17 nghiên cứu: chơi có người lớn dẫn nhẹ giúp học 
 **Cách làm:** một trang HTML tự chứa, chạy được trên điện thoại; nút to từ 60 px; chữ to; ít màu, không nhấp nháy; âm thanh mặc định tắt; ba mức khó do cha mẹ chọn; nhân vật tự vẽ, không dùng nhân vật có bản quyền. Có công cụ xuất bản trang thì đưa link, không thì gửi tệp.
 
 **Không dùng** để dỗ nín, trong bữa ăn, trong một giờ trước khi ngủ. Đồ chơi AI trò chuyện: không dùng dưới 6 tuổi; lớn hơn thì dùng cùng cha mẹ.
+
+*Nguồn: N53, N38, N80*
 
 ## Khuôn tạo trò mới
 Hỏi tối đa hai điều: tuổi và điều con thích. Trả về:

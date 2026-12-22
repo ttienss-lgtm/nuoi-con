@@ -43,4 +43,5 @@ z = RA / "nuoi-con.skill"
 with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as o:
     for f in sorted(G.rglob("*")):
         if f.is_file(): o.write(f, f.relative_to(RA))
+(GOC / "tai-ve").mkdir(exist_ok=True); shutil.copy(z, GOC / "tai-ve/nuoi-con.zip")
 print("Đã gộp:", z, sum(1 for f in G.rglob("*") if f.is_file()), "tệp")

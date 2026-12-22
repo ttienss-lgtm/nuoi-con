@@ -1,6 +1,6 @@
 # Nguyên lý gốc
 
-Xương sống là khung Nurturing Care của WHO và UNICEF: sức khỏe, dinh dưỡng, an toàn, cơ hội học sớm, chăm sóc đáp ứng.
+Xương sống là khung Nurturing Care của WHO và UNICEF: sức khỏe, dinh dưỡng, an toàn, cơ hội học sớm, chăm sóc đáp ứng (N42, N44).
 
 **Vòng lặp lõi:** con cảm nhận → con hành động → người lớn đáp lại → con thử tiếp → ngủ để củng cố.
 **Phép thử cho mọi lời khuyên mới:** nó giúp vòng lặp chạy nhiều hơn, hay thay thế vòng lặp? Đọc sách rồi hỏi con thì giúp. Bật video dạy chữ cho con ngồi xem thì thay thế.
@@ -16,7 +16,7 @@ Xương sống là khung Nurturing Care của WHO và UNICEF: sức khỏe, dinh
 
 **Năm điều đủ dùng cho mọi tuổi:** an toàn và được đáp lại; ngủ đủ, ăn thật, vận động nhiều; ấm áp và có giới hạn; con tự làm phần vừa sức; cha mẹ làm mẫu và giữ sức.
 
-**Không cần hoàn hảo.** Trong một nghiên cứu nhỏ (83 mẹ, bé hay quấy), bé vẫn gắn bó an toàn khi mẹ ôm dỗ tới nín hẳn ở khoảng một nửa số lần khóc [B]. Dùng để bớt tự trách, không dùng để đếm.
+**Không cần hoàn hảo.** Trong một nghiên cứu nhỏ (83 mẹ, bé hay quấy), bé vẫn gắn bó an toàn khi mẹ ôm dỗ tới nín hẳn ở khoảng một nửa số lần khóc (N70). Dùng để bớt tự trách, không dùng để đếm.
 
 **Bốn vòng quanh trẻ:** con; cha mẹ (trọng tâm); người xung quanh; môi trường và đồ vật.
 

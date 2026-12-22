@@ -6,6 +6,8 @@
 **Nhìn theo con → gọi tên → chờ 5 giây → nối dài câu của con.**
 "Xe" → "Ừ, xe buýt to màu xanh." Số lượt đối đáp quan trọng hơn số từ con nghe: theo dõi 146 trẻ, lượt đối đáp lúc 18–24 tháng gắn với kết quả ngôn ngữ và IQ mười năm sau [B, mối liên hệ, chưa chứng minh nhân quả].
 
+*Nguồn: N71, N44*
+
 ## Theo tuổi
 | Tuổi | Nói và đọc | Hát và nhịp |
 |---|---|---|
@@ -21,6 +23,8 @@
 ## Đọc sách
 Mười phút mỗi tối, cha đọc ít nhất nửa số tối. Ba cuốn trong tầm tay bé. Đọc lại một cuốn nhiều lần là tốt. Hỏi về hình, không kiểm tra bài. Nhà có từ ba cuốn sách thiếu nhi thì cả cha lẫn mẹ đọc cho con nhiều hơn (khảo sát Việt Nam 2013–2014).
 
+*Nguồn: N77*
+
 ## Hai thứ tiếng
 Không gây chậm nói. Cha mẹ nói tiếng mình thạo nhất. Trộn hai tiếng là bình thường. Muốn giữ tiếng Anh thì cần người nói thật và đều, không phải video. Đếm vốn từ thì cộng cả hai tiếng.
 
@@ -29,3 +33,5 @@ Không gây chậm nói. Cha mẹ nói tiếng mình thạo nhất. Trộn hai t
 
 ## Âm nhạc
 Có ích khi con được **chơi cùng**. Thử nghiệm ngẫu nhiên với 39 trẻ 9 tháng: gõ nhịp cùng cha mẹ 12 buổi thì não phản ứng mạnh hơn với nhịp nhạc và nhịp lời nói [B, mẫu nhỏ]. Nhạc nền suốt ngày không thay được. Mở vừa đủ nghe, loa để xa nôi, có lúc yên lặng.
+
+*Nguồn: N72*

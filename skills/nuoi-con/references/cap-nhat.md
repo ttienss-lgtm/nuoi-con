@@ -21,6 +21,8 @@ Hỏi lần lượt, dừng ở câu "có" đầu tiên:
 
 **Nhãn chắc chắn:** [A] hướng dẫn y tế hoặc tổng hợp nhiều nghiên cứu; [B] một nghiên cứu tốt; [C] ý kiến chuyên gia hoặc tổng hợp của người soạn; [V] thực hành văn hóa. Dòng về an toàn và sức khỏe chỉ nhận [A].
 
-**Sau khi sửa:** chạy câu thử của skill đó và câu khẩn của skill mẹ, ghi `CHANGELOG.md`, tăng phiên bản, chạy `python3 scripts/kiem.py`, rồi `python3 scripts/gop-goi.py` để đóng gói lại.
+**Ngoại lệ của "một nhà":** mục "Khi không mở được tệp" trong `SKILL.md` của skill mẹ là bản rút gọn của thẻ tuần và sơ cứu hóc. Sửa bản gốc thì sửa cả ở đó.
+
+**Sau khi sửa:** chạy câu thử của skill đó và câu khẩn của skill mẹ, ghi `CHANGELOG.md`, tăng phiên bản, chạy `python3 scripts/kiem.py`, rồi `python3 scripts/gop-goi.py` và `python3 scripts/gop-moi-ai.py` để đóng gói lại.
 
 **Rà soát:** tiêm chủng và chế độ bảo hiểm mỗi 6 tháng (lần tới 06/2027), phần còn lại mỗi năm (12/2027).

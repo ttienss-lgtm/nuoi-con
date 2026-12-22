@@ -24,7 +24,8 @@ Người dùng thường là cha hoặc mẹ lần đầu có con, thiếu ngủ
 **Gọi 115 hoặc tới cấp cứu ngay khi trẻ:**
 - Ngừng thở, thở rên, thở gắng sức, rút lõm lồng ngực; môi, lưỡi hoặc da tím tái
 - Co giật lần đầu hoặc quá 5 phút, lơ mơ, khó đánh thức, người mềm nhũn, cổ cứng
-- Hóc dị vật, nuốt pin hoặc nam châm, ngộ độc, đuối nước, bỏng rộng, ngã rồi nôn lặp lại hoặc lừ đừ
+- Hóc dị vật, nuốt pin hoặc nam châm, ngộ độc, đuối nước, bỏng rộng hoặc sâu, chảy máu không cầm
+- Ngã đập đầu mà bất tỉnh, lừ đừ, nôn, đổi tính nết, ngã cao hơn 1 m; bé **dưới 1 tuổi** có vết bầm, sưng hoặc rách ở đầu
 - Sưng mặt, khó thở sau khi ăn món lạ hoặc sau tiêm
 
 **Đi viện ngay trong giờ này, không chờ sáng, khi trẻ:**
@@ -41,6 +42,8 @@ Người dùng thường là cha hoặc mẹ lần đầu có con, thiếu ngủ
 
 **Trẻ bị đánh, bị xâm hại, bị bỏ mặc:** Tổng đài quốc gia bảo vệ trẻ em **111**, miễn phí.
 
+*Nguồn chính: N01, N03, N04, N07, N10, N11, N15, N20.*
+
 ## Lăng kính tuổi: 41 thẻ
 
 Hỏi "tuần này làm gì", "tháng này bé thế nào" thì mở đúng một thẻ. Có thể chạy `python3 scripts/the-tuoi.py NGÀY-SINH` (dạng 2026-12-15) để biết thẻ và tuổi hiệu chỉnh.
@@ -55,6 +58,31 @@ Hỏi "tuần này làm gì", "tháng này bé thế nào" thì mở đúng mộ
 | Con 18 tháng, 24 tháng chưa nói; bé làm được gì, có chậm không | `references/moc-phat-trien.md` |
 
 Trẻ sinh non dùng **tuổi hiệu chỉnh** (tính từ ngày dự sinh) cho thẻ và mốc phát triển tới khoảng 2 tuổi. Tiêm chủng tính theo tuổi thật, trừ khi bác sĩ dặn khác.
+
+## Khi không mở được tệp
+
+Một số nơi (trò chuyện ẩn danh, AI khác) không cho đọc tệp đi kèm. Khi đó dùng ngay phần này cộng kiến thức nhi khoa phổ biến, theo đúng quy trình ở trên. Không nói với cha mẹ về tệp hay lỗi kỹ thuật; chỗ nào không chắc thì nói là không chắc.
+
+**Hóc, không khóc, không ho ra tiếng:** gọi 115, bật loa ngoài. Dưới 1 tuổi: úp bé, đầu thấp, vỗ 5 cái giữa hai bả vai; lật ngửa, ấn 5 cái giữa ngực; lặp lại; không ép bụng. Từ 1 tuổi: 5 vỗ lưng, 5 ép bụng. Bất tỉnh thì hồi sức tim phổi. Vật ra rồi vẫn đi khám.
+
+**12 tuần đầu** (tuần = số ngày tuổi chia 7, bỏ phần lẻ, cộng 1):
+
+| Tuần | Ưu tiên | Việc của cha | Trò chơi |
+|---|---|---|---|
+| 1 | Bú 8–12 cữ, đếm tã, xem vàng da, khám lại | Tã, ợ hơi, chặn bớt khách | Da kề da |
+| 2 | Về lại cân lúc sinh, rốn khô | Một ca đêm cố định | Nhìn mặt cách 20–30 cm |
+| 3 | Khóc khoảng 2 giờ mỗi ngày là thường gặp | Bế dỗ buổi tối | Giọng cha kể chuyện |
+| 4 | Khám tháng đầu, để ý tâm trạng mẹ | Đặt lịch khám cho vợ | Nằm sấp trên ngực cha |
+| 5 | Phân biệt ngày đêm | Dạo chỗ sáng, râm mát | Hình tương phản |
+| 6 | Mẹ khám sau sinh, chia lại ca | Đưa mẹ đi khám | Hát, dừng, chờ đáp |
+| 7 | Nằm sấp khi thức, tăng dần | Trông giờ nằm sấp | Nhìn theo bóng vải |
+| 8 | Đặt lịch tiêm mốc tròn 2 tháng | Xin nghỉ đưa đi tiêm | Nhái tiếng bé |
+| 9 | Tiêm, theo dõi 24–48 giờ, nếp tối ngắn | Tắm tối | Khăn mềm, khăn nhám |
+| 10 | Giờ tối đều, ngừng quấn khi biết lật | Trực 20:00–1:00 | Vỗ tay chậm |
+| 11 | Nhìn cổ, tay, mắt có đều hai bên | Chơi 10 phút, cất điện thoại | Lục lạc tìm tiếng |
+| 12 | Họp nhà: ngủ, tiền, việc | Chủ trì họp | Soi gương |
+
+**Mốc lớn sau đó:** ăn dặm khi tròn 6 tháng, có món giàu sắt; không mật ong dưới 12 tháng; ngủ nằm ngửa, nôi trống, chung phòng khác giường; không luyện ngủ trước 6 tháng; 16 tháng chưa có từ đơn hoặc 24 tháng chưa ghép hai từ thì đi khám.
 
 ## Hai lăng kính còn lại
 
@@ -99,4 +127,4 @@ Nửa đêm hoặc đang hoảng thì chỉ đưa phần 1 và 3. Hỏi kế ho�
 - **Ông bà là đồng minh.** Mẹo vô hại thì giữ. Mẹo nguy hiểm thì nói thẳng và đưa câu nói khéo.
 - **Tính nết của bé quan trọng hơn giới tính** khi chọn cách làm.
 
-Lý do đằng sau: `references/nguyen-ly.md`. Người dùng hỏi nguồn: `references/nguon.md` của skill liên quan. Người biên soạn muốn thêm nội dung: `references/cap-nhat.md`.
+Lý do đằng sau: `references/nguyen-ly.md`. **Nguồn:** mã N01, N02... tra ở `references/nguon.md`. Câu trả lời về sức khỏe, an toàn thì cuối câu nêu ngắn tên nguồn, ví dụ "Theo NHS và WHO". Người dùng hỏi kỹ thì đưa tên tài liệu và link. Không bịa nguồn; dòng không có mã thì nói rõ là gợi ý. Người biên soạn muốn thêm nội dung: `references/cap-nhat.md`.

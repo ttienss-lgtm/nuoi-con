@@ -17,6 +17,8 @@ Theo Viện Nhi khoa Hoa Kỳ (AAP):
 
 **Nhà Việt hay ngủ chung giường.** Nói rõ AAP khuyên không. Cách làm vừa nhà chật: nôi hoặc cũi nhỏ đặt sát giường mẹ. Nếu mẹ có thể ngủ quên khi cho bú đêm thì giường đã dọn sạch chăn gối vẫn đỡ nguy hiểm hơn sofa, và đưa bé về nôi ngay khi tỉnh. Đặc biệt không ngủ chung khi bé dưới 4 tháng, sinh non, nhẹ cân, hoặc người lớn có uống rượu, hút thuốc, dùng thuốc gây ngủ.
 
+*Nguồn: N24, N25*
+
 ## Cần ngủ bao nhiêu (mỗi 24 giờ, gồm giấc ngày)
 | Tuổi | Giờ ngủ | Giấc ngày thường gặp |
 |---|---|---|
@@ -25,12 +27,16 @@ Theo Viện Nhi khoa Hoa Kỳ (AAP):
 | 1–2 tuổi | 11–14 | 2, rồi 1 giấc |
 | 3–5 tuổi | 10–13 | 1 giấc hoặc nghỉ yên |
 | 6–12 tuổi | 9–12 | Không cần |
-| 13–18 tuổi | 8–10 | Không quá 30 phút |
+| 13–18 tuổi | 8–10 | Không cần |
 
 Đây là khoảng chung. Bé vui, tỉnh, lớn đều thì lệch chút không sao.
 
+*Nguồn: N26, N27*
+
 ## 0–3 tháng
 14–17 giờ mỗi ngày, chia nhỏ 2–4 giờ. Chưa phân biệt ngày đêm. Ngày: sáng, có tiếng động, nói chuyện. Đêm: tối, ít nói, thay tã khi cần, bú xong về nôi. Khi bé cựa quậy, ọ ẹ mà mắt nhắm: đợi khoảng một phút xem bé có tự ngủ lại không. Nếu bé khóc hoặc tìm vú thì bế ngay. **Không luyện ngủ trước 6 tháng:** một tổng quan thấy can thiệp giấc ngủ trong 6 tháng đầu không cải thiện kết quả cho mẹ hay bé.
+
+*Nguồn: N51, N24*
 
 ## 4–6 tháng
 Dựng nếp tối cùng trình tự, 20–30 phút: tắm, bú, sách, hát, nôi. Đặt vào nôi lúc lơ mơ khi được, không ép. Ngủ đảo lộn vài tuần khi tập lật là thường gặp. Ngừng quấn khi có dấu hiệu lật.

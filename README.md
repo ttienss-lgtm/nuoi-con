@@ -4,6 +4,26 @@ Bộ skill nuôi dạy con cho cha mẹ Việt, từ sơ sinh đến 18 tuổi: 
 
 **Tác giả:** [Nguyễn Ngọc Tiên Tiến](https://tientien.me), Founder [PEACH Consulting](https://peach.vn/) & [AAU Academy](https://aau.vn/). Tìm hiểu thêm về tác giả: **[tientien.me](https://tientien.me)**
 
+## Nội dung lấy từ đâu
+
+Danh mục **[NGUON.md](NGUON.md)** ghi 86 nguồn kèm tác giả, tên tài liệu, năm và link. Mỗi nguồn được xếp hạng và ghi rõ đã đọc trang hay mới đọc phần tóm tắt.
+
+- **Y tế và an toàn:** WHO, Bộ Y tế, Bệnh viện Nhi Đồng 1, Bệnh viện Nhi Trung ương, Viện Hàn lâm Nhi khoa Hoa Kỳ (AAP), CDC, NHS.
+- **Nuôi dạy, chơi, học:** các tổng hợp nhiều nghiên cứu và nghiên cứu có bình duyệt.
+- **Phần chưa đủ nguồn** được liệt kê công khai ở cuối danh mục, để bạn biết chỗ nào chỉ là gợi ý.
+- **Chưa có bác sĩ nhi thẩm định.** Nếu bạn là bác sĩ nhi và muốn góp ý, xin mở một Issue.
+
+## Dùng với AI nào cũng được
+
+| Bạn dùng | Cách làm |
+|---|---|
+| Claude, bản plugin (đủ 10 skill) | Customize > Plugins > Add > Add marketplace, nhập `ttienss-lgtm/nuoi-con`, rồi cài `nuoi-con` |
+| Claude, bản một tệp cài | Xem mục "Cài trong 3 phút" bên dưới |
+| ChatGPT, Gemini và AI khác đọc được tệp đính kèm | Tải **[nuoi-con-mot-tep.md](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/nuoi-con-mot-tep.md)**, đính kèm vào khung chat, nhắn "Làm theo tệp này", rồi hỏi |
+| AI không nhận tệp | Dán nội dung **[cau-lenh.txt](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/cau-lenh.txt)** vào đầu cuộc trò chuyện (bản này chỉ có quy tắc an toàn và cách trả lời) |
+
+Chỉ cài một bản trên Claude, đừng cài cả plugin lẫn tệp. Đã thử trên Claude và Gemini; chưa thử trên ChatGPT.
+
 ## Cài trong 3 phút (ứng dụng Claude)
 
 1. Tải tệp: **[nuoi-con.zip](https://github.com/ttienss-lgtm/nuoi-con/raw/main/tai-ve/nuoi-con.zip)**. Không giải nén.
@@ -44,8 +64,8 @@ Tên nút có thể đổi theo bản cập nhật; hướng dẫn chính thức
 Báo lỗi hoặc góp ý: mở một Issue, kèm nguồn nếu là nội dung y tế.
 
 **Cập nhật:** đọc `skills/nuoi-con/references/cap-nhat.md` để biết ghi vào đâu.
-**Kiểm:** `python3 scripts/kiem.py`. **Đóng gói tặng:** `python3 scripts/gop-goi.py`, rồi chép `dist/nuoi-con.skill` vào `tai-ve/nuoi-con.zip`.
-Không đưa thông tin thật của bé vào repo hoặc Issue. Mức chắc chắn và nguồn nằm trong tệp `nguon.md` của từng skill.
+**Kiểm:** `python3 scripts/kiem.py`. **Đóng gói:** `python3 scripts/gop-goi.py && python3 scripts/gop-moi-ai.py`.
+Không đưa thông tin thật của bé vào repo hoặc Issue. Thêm hoặc sửa nguồn ở `skills/nuoi-con/references/nguon.md`, rồi chép sang `NGUON.md`.
 
 ## Giấy phép
 

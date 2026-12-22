@@ -7,6 +7,8 @@
 
 Anh xếp giao tiếp, thể chất, cảm xúc xã hội trước đọc viết và toán. Trung Quốc và Hàn Quốc đang dùng luật để hãm việc dạy và thi trước tuổi. Con tự thích chữ thì cứ trả lời; đừng biến thành bài tập.
 
+*Nguồn: N100, N102, N108*
+
 ## Khung chung
 | Tuổi | Ngủ mỗi đêm | Vai của cha mẹ |
 |---|---|---|
@@ -16,6 +18,8 @@ Anh xếp giao tiếp, thể chất, cảm xúc xã hội trước đọc viết
 | 16–18 | 8–10 giờ | Người đồng hành: con quyết phần lớn, cha mẹ giữ lằn ranh an toàn |
 
 Vận động trung bình 60 phút mỗi ngày. Ra ngoài trời khoảng 2 giờ mỗi ngày giúp giảm nguy cơ cận thị. Ăn cùng nhau, càng nhiều bữa càng tốt.
+
+*Nguồn: N27, N45*
 
 ## 6–11 tuổi
 Con cần cảm giác "mình làm được". Dựng nếp: giờ ngủ, chỗ học, cặp soạn từ tối. Ba tuần đầu làm cùng, sau lùi dần. Hỏi "Hôm nay con hỏi câu gì?" và "Có gì khó?" thay cho "Mấy điểm?". Đọc cùng nhau vẫn có ích khi con đã biết đọc.
@@ -30,6 +34,8 @@ Con cần cảm giác "mình làm được". Dựng nếp: giờ ngủ, chỗ h�
 
 Con kém một môn: tìm đúng lỗ hổng từ lớp dưới, kiểm tra mắt, tai, giấc ngủ, rồi mới tính học thêm. Đọc viết khó kéo dài, đảo chữ, rất kém tập trung ở cả nhà lẫn trường: đi đánh giá chuyên môn.
 
+*Nguồn: N60*
+
 ## Học thêm
 Hỏi 4 câu: Học để lấp lỗ hổng nào? Con có đồng ý? Có còn đủ ngủ và chơi? Sau 8 tuần đo bằng gì? Không trả lời được câu 1 và câu 4 thì chưa nên. Mỗi tuần giữ ít nhất một ngày trống. Dừng khi con mất ngủ, đau bụng đau đầu trước giờ học, mất hứng cả môn từng thích.
 
@@ -39,6 +45,8 @@ Hỏi 4 câu: Học để lấp lỗ hổng nào? Con có đồng ý? Có còn �
 - Phần lớn mạng xã hội đặt mốc từ 13 tuổi; pháp luật nhiều nước đang siết, cần tra mới.
 - Dạy bốn câu: không gửi ảnh riêng tư, không gặp người quen qua mạng một mình, bị dọa thì **không trả tiền, không xóa, kể ba mẹ**, ba mẹ hứa không trách vì đã kể.
 - AI: dùng để hỏi, kiểm tra, giải thích; con phải tự làm phần nghĩ.
+
+*Nguồn: N38*
 
 ## Tiền và việc nhà
 6–8 tuổi: ba hũ tiêu, để dành, chia sẻ. 9–12: tự quản tiền quà theo tuần, so giá. 13–15: ngân sách quần áo theo tháng. 16–18: tài khoản, kế hoạch, làm thêm an toàn. Việc nhà là phần đóng góp, không trả công cho mọi việc. Sai một khoản nhỏ lúc này rẻ hơn sai lớn lúc 25 tuổi.

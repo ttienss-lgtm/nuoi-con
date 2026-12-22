@@ -11,6 +11,8 @@ Trong 6 tuần đầu bé khóc trung bình khoảng 2 giờ mỗi ngày, rồi 
 
 **Khám khi:** khóc the thé hoặc yếu khác thường, sốt, bỏ bú, nôn xanh, bụng chướng, khóc liên tục không dỗ được.
 
+*Nguồn: N50*
+
 ## Cứ đặt xuống là khóc
 Bình thường ở 0–3 tháng. Đợi bé ngủ sâu, tay buông lỏng rồi hạ mông trước, đầu sau, giữ tay trên ngực bé một phút. Làm ấm ga bằng tay. Ngày thì địu, đêm thì chia ca. **Người bế buồn ngủ thì đặt bé xuống, dù bé khóc**, vì ngủ quên với bé trên sofa rất nguy hiểm.
 
@@ -20,6 +22,8 @@ Ngày: mở rèm, nói chuyện, không để ngủ quá 3 giờ một giấc. �
 ## Cả nhà ngủ chung một giường
 Nói rõ khuyến cáo: chung phòng, khác mặt nằm, tới ít nhất 6 tháng. Nhà chật: nôi nhỏ, hoặc nệm cứng riêng cho bé sát giường. Rủi ro tăng mạnh khi bé dưới 4 tháng, sinh non, hoặc người lớn hút thuốc, uống rượu, dùng thuốc gây ngủ: khi đó tuyệt đối không.
 **Nói với bà:** "Bác sĩ dặn cháu nằm riêng cho dễ thở, con kê nôi sát giường để mẹ với tay là tới."
+
+*Nguồn: N24*
 
 ## Thức đêm nhiều lần sau 6 tháng
 Xem lần lượt: ăn ngày đủ chưa, giấc ngày quá muộn không, phòng nóng, mọc răng, ốm, bé chỉ biết ngủ khi được bế. Sửa một thứ mỗi 3–4 đêm.
@@ -31,4 +35,6 @@ Giữ nguyên trình tự tối, mang khăn quen (để ngoài nôi với bé d�
 Hoảng sợ đêm: la hét, mắt mở, không tỉnh. Giữ an toàn, không lay dậy, sáng con không nhớ. Ác mộng: con tỉnh, ôm và nghe. Ngáy to kèm ngừng thở, cơn dày: đi khám.
 
 ## Tè dầm
-Tới 5–6 tuổi vẫn thường gặp. Bớt uống trước ngủ, đi tiểu trước khi lên giường, lót nệm, không mắng. Từ 7 tuổi, hoặc đã khô mà tè lại: đi khám.
+Dưới 5 tuổi là bình thường. Uống đủ nước ban ngày, đi tiểu trước khi ngủ, lót nệm, không phạt. Từ 5 tuổi mà còn thường xuyên, làm con buồn, hoặc đã khô mà tè lại: đi khám, có cách chữa.
+
+*Nguồn: N28*

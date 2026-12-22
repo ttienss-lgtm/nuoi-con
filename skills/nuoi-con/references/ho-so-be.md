@@ -17,7 +17,7 @@ Luật nhà đã chốt:
 Điều bác sĩ dặn:
 ```
 
-**Tính nết** không phải nhãn cho cả đời. Bé dễ: đừng quên vì bé ít đòi. Bé chậm quen: báo trước, cho thời gian. Bé hay quấy, nhạy: giảm kích thích, nếp đều; nhóm này chịu hại nhiều hơn khi bị gắt, và được lợi nhiều hơn khi cha mẹ kiên nhẫn [A].
+**Tính nết** không phải nhãn cho cả đời. Bé dễ: đừng quên vì bé ít đòi. Bé chậm quen: báo trước, cho thời gian. Bé hay quấy, nhạy: giảm kích thích, nếp đều; nhóm này chịu hại nhiều hơn khi bị gắt, và được lợi nhiều hơn khi cha mẹ kiên nhẫn (N59).
 
 **Dòng cập nhật mẫu:** "22/12: 5,1 kg; đã tiêm mốc 2 tháng, sốt nhẹ 1 ngày; ngủ dài nhất 4 giờ."
 

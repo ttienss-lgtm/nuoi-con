@@ -25,14 +25,22 @@ Ngoài năm giác quan quen thuộc còn thăng bằng và cảm nhận vị tr�
 ## 1–3 tuổi
 Ít nhất 180 phút vận động mỗi ngày, rải ra. Leo, chạy, đẩy, xúc cát, nghịch nước có người trông. Chơi 10–15 phút do con dẫn: ngồi ngang tầm, nói lại điều con làm, không chỉ đạo, không hỏi dồn.
 
+*Nguồn: N26*
+
 ## 3–6 tuổi
 Ít nhất 180 phút, trong đó 60 phút vận động mạnh. **Chơi là học:** đóng vai, xếp hình, đất nặn, nghe kể chuyện xây tập trung, tự kiềm chế, ngôn ngữ. Cho mạo hiểm vừa sức: leo thấp, đi thăng bằng, dùng kéo đầu tròn. Người lớn đứng gần, hỏi "con định đặt chân ở đâu?" thay cho "coi chừng té".
 
+*Nguồn: N26*
+
 ## 6–18 tuổi
 60 phút vận động mỗi ngày. Ngoài trời khoảng 2 giờ khi có thể, giúp giảm nguy cơ cận thị. Một môn vận động con thích hơn ba môn cha mẹ chọn. Đau kéo dài, chấn thương lặp lại: nghỉ và khám.
+
+*Nguồn: N45*
 
 ## Những điều cần bác bỏ
 - Nhạc cổ điển làm con thông minh hơn: chưa có bằng chứng.
 - Video, thẻ hình tốc độ cao dạy bé nói sớm: không thay được người nói với bé.
 - "Con học kiểu nhìn hay kiểu nghe" rồi chỉ dạy một kiểu: không có cơ sở vững.
 - Càng nhiều đồ chơi càng tốt: nghiên cứu 36 trẻ thấy 4 món thì chơi lâu và đa dạng hơn 16 món [B].
+
+*Nguồn: N73, N75*

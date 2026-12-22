@@ -10,6 +10,8 @@
 
 Không nói "con trai nói trễ", "ba nó hồi xưa cũng vậy". Can thiệp sớm có lợi kể cả khi bé bắt kịp sau này. **Mất từ đã có là đi khám ngay trong tuần.**
 
+*Nguồn: N22, N23*
+
 ## Con chỉ xem video tiếng Anh, nói tiếng Anh một mình
 Xem con có dùng từ để xin, khoe, trả lời người khác không. Chỉ nhại, không giao tiếp: sàng lọc. Giảm video, tăng người thật.
 

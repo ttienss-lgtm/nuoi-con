@@ -1,6 +1,6 @@
 # Con trai và con gái: chung, riêng, định kiến
 
-**Dạy theo đứa trẻ trước, theo giới sau.** Tổng hợp nhiều nghiên cứu thấy 78% khác biệt đo được là rất nhỏ hoặc bằng không [A]. Dữ liệu 26.055 trẻ 7–48 tháng ở 9 nước: bé gái nhỉnh hơn về ngôn ngữ 0,14 và cảm xúc, xã hội 0,17 độ lệch chuẩn [A]. Hai nhóm chồng lên nhau gần hết, nên không đoán được một bé qua giới tính. Vận động không khác một cách hệ thống.
+**Dạy theo đứa trẻ trước, theo giới sau.** Tổng hợp nhiều nghiên cứu thấy 78% khác biệt đo được là rất nhỏ hoặc bằng không (N61). Dữ liệu 26.055 trẻ 7–48 tháng ở 9 nước: bé gái nhỉnh hơn về ngôn ngữ 0,14 và cảm xúc, xã hội 0,17 độ lệch chuẩn (N76). Hai nhóm chồng lên nhau gần hết, nên không đoán được một bé qua giới tính. Vận động không khác một cách hệ thống.
 
 | | Chung | Con trai để ý | Con gái để ý |
 |---|---|---|---|
@@ -23,3 +23,5 @@
 - Trách vợ vì sinh con gái → giới tính của con do tinh trùng của cha quyết định, và không ai chọn được.
 
 Khi nào **không** dùng tệp này: câu hỏi về bú, ngủ, sốt, ăn dặm. Giới tính không làm câu trả lời khác đi thì đừng nhắc.
+
+*Mốc dậy thì: N21. Dòng vệ sinh, sơ sinh, tinh hoàn: chưa mở lại nguồn gốc, xem mục cuối của `nguon.md`.*

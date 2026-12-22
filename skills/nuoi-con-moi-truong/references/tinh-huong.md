@@ -6,16 +6,22 @@
 Ba thứ đủ dùng: chỗ ngủ riêng cho bé sát giường, một tấm thảm sạch, một giỏ 5 món đồ chơi. Đêm tối và yên hơn quan trọng hơn phòng riêng.
 
 ## Muỗi
-Màn cả ngày lẫn đêm, lật úp vật chứa nước mỗi tuần, quần áo dài mỏng. Bé dưới 2 tháng: chỉ dùng màn và quần áo, không bôi thuốc chống muỗi. Lớn hơn: theo tuổi ghi trên nhãn, hỏi dược sĩ, không bôi lên tay và quanh mắt, miệng. Không đốt nhang muỗi trong phòng kín có bé.
+Màn cả ngày lẫn đêm, lật úp vật chứa nước mỗi tuần, quần áo dài mỏng. Bé dưới 2 tháng: chỉ dùng màn và quần áo, không bôi thuốc chống muỗi. Lớn hơn: theo tuổi ghi trên nhãn, hỏi dược sĩ, không bôi lên tay, quanh mắt, miệng, da trầy. Dưới 3 tuổi không dùng tinh dầu bạch đàn chanh (OLE, PMD). Không đốt nhang muỗi trong phòng kín có bé.
+
+*Nguồn: N37*
 
 ## Người nhà hút thuốc
 Không có mức khói nào an toàn cho bé. Mở cửa sổ không đủ. "Anh hút ngoài đường giúp em, thay áo, rửa tay rồi hãy bế cháu." Cha hút thuốc: tuyệt đối không ngủ chung giường với bé; hỏi trạm y tế về cai thuốc.
 
+*Nguồn: N36*
+
 ## Hàng xóm hát karaoke, công trình ồn
 Chuyển nôi sang phòng xa nguồn ồn, đóng cửa, rèm dày. Cần nói to mới nghe nhau ở khoảng một cánh tay là quá ồn. Tiệc cưới, pháo hoa: không đưa bé nhỏ đi. Máy ồn trắng: để xa, mức nhỏ nhất, thời gian ngắn.
 
+*Nguồn: N35*
+
 ## Điều hòa, nóng, lạnh
-Khoảng 26–28°C là dễ chịu cho đa số nhà Việt, gió không thổi thẳng. Sờ ngực, gáy để biết, không sờ tay chân. Mặc hơn người lớn một lớp.
+Đặt mức người lớn mặc áo mỏng thấy dễ chịu, gió không thổi thẳng vào bé. Sờ ngực, gáy để biết, không sờ tay chân. Mặc hơn người lớn một lớp.
 
 ## Chó, mèo
 Không để riêng với bé, kể cả con hiền. Không cho ngủ trong nôi. Tiêm dại đủ. Dạy con không chạm khi con vật đang ăn, ngủ.

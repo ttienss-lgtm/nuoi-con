@@ -121,3 +121,5 @@ Mỗi nước có nhiều kiểu gia đình. Phần dưới là xu hướng và 
 
 ## Nhật, Hàn, Trung, Việt: ngủ chung
 Ngủ chung là nếp phổ biến, nhưng an toàn cho bé dưới 1 tuổi theo y học: chung phòng, khác mặt nằm. Xem skill `nuoi-con-ngu-nghi`.
+
+*Nguồn theo nước: Anh N100, Úc N101, Trung Quốc N102, Hà Lan và Đan Mạch N103, Phần Lan N104 N105, Israel N104 N106 N107 N78, Hàn Quốc N108, Nhật N109. Mỹ: N44. Cột "lấy về, đừng lấy" và "làm ở nhà Việt" là tổng hợp của người soạn. Phần Pháp chưa có nguồn mạnh, chỉ coi là gợi ý văn hóa.*

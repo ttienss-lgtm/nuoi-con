@@ -41,4 +41,4 @@ Xem 4 câu ở mục Học thêm. Chọn mốc thử hoặc dừng. Dừng một
 Giữ ngủ 8 giờ, vận động 20 phút, ăn đúng bữa. "Thi xong, kết quả nào con vẫn là con của ba." Mất ngủ dài, nôn, hoảng loạn: gặp chuyên gia. Nói không muốn sống: không để một mình, đi khám ngay.
 
 ## Chọn trường
-Ba thứ xem tại chỗ: cô nói với trẻ thế nào, giờ ra chơi, cách trường xử lý bắt nạt. Đường đi quá 45 phút mỗi chiều là cái giá lớn về giấc ngủ.
+Ba thứ xem tại chỗ: cô nói với trẻ thế nào, giờ ra chơi, cách trường xử lý bắt nạt. Đường đi xa lấy vào giờ ngủ và giờ chơi của con.

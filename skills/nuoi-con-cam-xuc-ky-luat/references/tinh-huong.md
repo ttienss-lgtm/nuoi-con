@@ -20,6 +20,8 @@ Thường sẵn sàng từ 18 tháng đến 3 tuổi: khô khoảng 2 giờ, bi�
 ## Lỡ đánh, lỡ quát con
 Không lên án người hỏi. Bước 1: xem con có đau, có cần khám không. Bước 2: xin lỗi, không kèm chữ "nhưng": "Ba đánh con là sai. Ba giận nhưng ba không được đánh." Bước 3: tìm lúc hay bùng nổ (đói, mệt, trễ giờ) và chuẩn bị một câu rời đi: "Ba cần thở 2 phút." Lặp lại nhiều lần hoặc sợ mình làm con bị thương: nhờ người trông con ngay, gặp chuyên gia tâm lý, 111 có thể tư vấn.
 
+*Nguồn: N39*
+
 ## Con nói "con ghét ba"
 "Con đang giận ba lắm. Ba vẫn ở đây." Giữ luật. Nói chuyện lại sau khi nguôi.
 
@@ -31,6 +33,8 @@ Tách ra, xem ai đau, không xử ai đúng khi đang nóng. Mỗi đứa nói 
 
 ## Con ghen với em
 Thụt lùi (đòi bú bình, tè dầm) là thường gặp. Mỗi ngày 10 phút riêng với con lớn, cho phụ một việc nhỏ, khách đến thì chào con lớn trước.
+
+*Nguồn: N40*
 
 ## Con nhút nhát, chậm quen
 Không gán nhãn trước mặt con. Đến sớm, đứng cạnh, để con quan sát rồi tự vào. Khen lúc con thử.

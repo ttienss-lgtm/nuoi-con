@@ -5,6 +5,8 @@
 ## Ba điều ai chăm bé cũng phải giống nhau
 **Luật an toàn · đáp lại khi con cần · không ép và không dọa.** Phần còn lại mỗi người có cách thương riêng. Trẻ gắn bó được với nhiều người; điều cần là thời gian bên nhau, dễ đoán và bền lâu.
 
+*Nguồn: N79*
+
 ## Trang cho ông bà
 Khi người dùng xin "trang gửi ông bà", đưa đúng khối dưới, chỉnh tuổi và cách xưng hô, chữ to, gửi Zalo được.
 ```
@@ -23,7 +25,7 @@ XIN ĐỪNG
 GỌI CON NGAY KHI cháu sốt, bú kém, khó thở, ngã
 Số cha: ........  Số mẹ: ........  Cấp cứu: 115
 ```
-Ông bà chăm cháu là quý. Tổng hợp quốc tế thấy trẻ do ông bà chăm có nguy cơ thừa cân, béo phì cao hơn khoảng 30%; đó là mối liên hệ, không phải lỗi. Thống nhất chuyện ăn từ sớm.
+Ông bà chăm cháu là quý. Tổng hợp quốc tế thấy trẻ do ông bà chăm có nguy cơ thừa cân, béo phì cao hơn khoảng 30%; đó là mối liên hệ, không phải lỗi. Thống nhất chuyện ăn từ sớm. *Nguồn: N55*
 
 ## Nói với ông bà
 Cảm ơn trước, nói lý do từ bác sĩ, giao một việc cụ thể.
@@ -51,9 +53,13 @@ Gọi ngay khi: sốt, ngã, nôn, khó thở. Cha ... Mẹ ... Cấp cứu 115
 ## Anh chị của bé
 Chuẩn bị trước sinh bằng sách, ảnh lúc con còn nhỏ. Sau sinh: giờ riêng mỗi ngày, việc nhỏ được khen, không để con lớn bế em một mình, không bắt nhường mãi. Thụt lùi một thời gian là thường gặp.
 
+*Nguồn: N40*
+
 ## Nhà trẻ, cô giáo
 Chọn trường bằng mắt: cô gọi tên và ngồi ngang tầm bé, sĩ số, giờ ra ngoài trời, cách cô xử lý bé khóc, bếp, lối thoát, cho phụ huynh vào bất chợt. Làm quen: đi cùng vài buổi ngắn, vật quen mang theo, chào dứt khoát. Khóc 2–4 tuần đầu là thường. Vết thương không giải thích được, sợ hãi một người cụ thể, thay đổi hành vi đột ngột: hỏi ngay, đưa đi khám.
 AAP khuyên tối đa 3 bé một cô ở 12 tháng, 4 bé một cô ở 13–35 tháng. Ở Việt Nam nhiều nơi đông hơn; ưu tiên nơi ít bé, cô ổn định, cho vào xem bất chợt.
+
+*Nguồn: N41*
 
 ## Họ hàng, khách, hàng xóm
 **Người cha đứng ra nói.** "Nhà em có bé nhỏ, mọi người rửa tay giúp em. Ai đang ho thì mình gọi video nhé." Nhờ việc cụ thể: nấu một nồi canh, giặt một mẻ đồ. Chặn lời so sánh: "Cháu theo đúng nhịp của cháu ạ." Không đăng ảnh bé khi chưa hỏi cha mẹ.

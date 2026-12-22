@@ -13,6 +13,8 @@
 
 Nước là rủi ro lớn nhất ở trẻ nhỏ Việt Nam: năm 2025 khoảng 1.512 trẻ chết đuối, nhóm 0–4 tuổi có tỷ lệ cao nhất.
 
+*Nguồn: N32, N94*
+
 ## Tám vùng quanh bé
 | Vùng | Nên có | Nên bỏ |
 |---|---|---|
@@ -25,12 +27,16 @@ Nước là rủi ro lớn nhất ở trẻ nhỏ Việt Nam: năm 2025 khoảng
 | Sách | Ít nhất ba cuốn trong tầm tay bé | Kệ cao cho khỏi rách |
 | Màn hình | Chỗ sạc chung ngoài phòng ngủ | Màn hình khi ăn và trong phòng ngủ của bé |
 
+*Nguồn: N25, N33, N34, N35, N36, N73, N75*
+
 ## Màn hình dưới 6 tuổi
 WHO: dưới 2 tuổi không nên; 2–4 tuổi tối đa 1 giờ mỗi ngày, càng ít càng tốt. Gọi video với người thân thì được. AAP 2026 nhấn mạnh chất lượng: xem cùng con, không tự phát tiếp, không máy khi ăn, phòng ngủ và một giờ trước khi ngủ. Không dùng điện thoại làm cách dỗ chính.
 
+*Nguồn: N26, N38*
+
 ## Mua gì cho bé sơ sinh
-**Cần:** nôi hoặc cũi đạt chuẩn, ga bọc sát, tã, 6–8 bộ đồ, khăn, nhiệt kế điện tử, chậu tắm, màn, ghế ô tô nếu đi ô tô. **Mượn hoặc chờ:** xe đẩy, máy hút sữa, ghế rung. **Không mua:** gối chống bẹt đầu, gối chặn, quây cũi, túi ngủ có hạt nặng, xe tập đi, phao cổ, vòng hổ phách.
-**Đồ cũ:** nôi thiếu ốc, song rộng hơn lon nước ngọt; ghế ô tô từng va chạm hoặc hết hạn: không dùng.
+**Cần:** nôi hoặc cũi đạt chuẩn, ga bọc sát, tã, 6–8 bộ đồ, khăn, nhiệt kế điện tử, chậu tắm, màn, ghế ô tô nếu đi ô tô. **Mượn hoặc chờ:** xe đẩy, máy hút sữa, ghế rung. **Không mua:** gối chống bẹt đầu, gối chặn, quây cũi, túi ngủ có hạt nặng, xe tập đi.
+**Đồ cũ:** nôi thiếu ốc, gãy, không có hướng dẫn hoặc đã bị thu hồi; ghế ô tô từng va chạm hoặc hết hạn: không dùng.
 
 ## Kiểm nhà trước khi bé biết bò (khoảng 6 tháng)
 Cha nằm xuống sàn, nhìn từ tầm mắt bé, đi từng phòng:
@@ -41,7 +47,7 @@ Cha nằm xuống sàn, nhìn từ tầm mắt bé, đi từng phòng:
 - [ ] Thuốc, nước tẩy, dầu hỏa khóa trên cao, không đựng trong chai nước uống
 - [ ] Lu, xô, bể, bồn cầu đậy; không để nước trong chậu
 - [ ] Pin cúc áo, nam châm, đồng xu, túi ni lông cất
-- [ ] Cây cảnh độc (trạng nguyên, vạn niên thanh, trúc đào) dời đi
+- [ ] Cây cảnh không rõ có độc hay không thì dời khỏi tầm tay
 - [ ] Số 115 và số cha mẹ dán ở cửa
 
 ## Góc cho trẻ 1–12 tuổi

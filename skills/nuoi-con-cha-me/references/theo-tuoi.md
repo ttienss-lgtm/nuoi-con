@@ -38,6 +38,8 @@ Hồi phục mất nhiều tuần, sinh mổ là phẫu thuật bụng lớn. V�
 
 Quan hệ trở lại khi vợ sẵn sàng, thường sau lần khám 6 tuần. Vẫn có thể thụ thai khi đang cho bú; hỏi bác sĩ về tránh thai.
 
+*Nguồn: N20*
+
 ## Tâm lý sau sinh
 - **Buồn thoáng qua:** từ ngày 2–3, hay khóc, tự hết trong 2 tuần.
 - **Trầm cảm sau sinh:** quá 2 tuần hoặc nặng dần; buồn, trống rỗng, không ngủ được cả khi con ngủ, tội lỗi, không gắn được với con. Là bệnh, chữa được, không phải yếu đuối. Đặt lịch khám giúp vợ và đi cùng.
@@ -45,6 +47,8 @@ Quan hệ trở lại khi vợ sẵn sàng, thường sau lần khám 6 tuần. 
 - **Cấp cứu:** nghe hoặc thấy điều không có, lú lẫn, hưng phấn bất thường, ý nghĩ hại mình hoặc hại con. Không để ở một mình, không để ở một mình với bé, đưa đi viện ngay.
 
 Câu mở lời: "Dạo này anh thấy em không như mọi khi. Anh lo. Mai anh đưa em đi khám, anh xin nghỉ rồi."
+
+*Nguồn: N20, N81*
 
 ## Thể hiện tình thương
 **Điều quan trọng là con cảm nhận được**, không phải cha mẹ hy sinh bao nhiêu.
@@ -67,17 +71,23 @@ Câu mở lời: "Dạo này anh thấy em không như mọi khi. Anh lo. Mai an
 
 Con gắn bó an toàn với cả cha và mẹ thì ít lo âu, trầm cảm hơn và ngôn ngữ tốt hơn; gắn bó riêng với cha hay riêng với mẹ cho kết quả ngang nhau [A, mối liên hệ].
 
+*Nguồn: N57, N70*
+
 ## Vợ chồng
 Họp 10 phút mỗi tuần: tuần này ai mệt nhất, việc nào chuyển người, tuần tới cần gì. Không cãi lúc 3 giờ sáng: ghi lại, bàn lúc đã ngủ. Hai người thống nhất luật trước mặt con, bất đồng thì nói riêng.
 Lỡ cãi nhau trước mặt con thì làm hòa cũng trước mặt con. Tổng hợp 93 nghiên cứu: cha mẹ phối hợp tốt đi kèm con ít vấn đề hơn, mức liên hệ nhỏ [A].
 
 **Có bạo lực trong nhà** (đánh, dọa, kiểm soát tiền, cấm liên lạc): không khuyên "nhịn vì con". Ưu tiên an toàn của người bị hại và con, gọi 113 khi nguy cấp, 111 cho trẻ em.
 
+*Nguồn: N56*
+
 ## Cha hoặc mẹ nuôi con một mình
 Lập danh sách ba người gọi được lúc nửa đêm. Chọn hai việc quan trọng mỗi ngày, bỏ phần còn lại. Con vẫn lớn tốt khi có một người lớn ổn định và ấm áp.
 
 ## Giấy tờ và quyền lợi ở Việt Nam
-Kiểm tra lại trên Cổng Dịch vụ công và với cơ quan bảo hiểm trước khi nộp. Số liệu dưới lấy từ trang tham khảo, tháng 12/2026.
+Kiểm tra lại trên Cổng Dịch vụ công và với cơ quan bảo hiểm trước khi nộp. Căn cứ: Luật Bảo hiểm xã hội 2024 (Điều 53), Luật Dân số 113/2025/QH15 và Nghị định 168/2026/NĐ-CP, tra qua trang pháp luật tháng 12/2026.
 - Đăng ký khai sinh trong 60 ngày; có thể làm liên thông với cư trú và thẻ bảo hiểm y tế. Trẻ dưới 6 tuổi được cấp thẻ bảo hiểm y tế miễn phí.
-- **Cha đang đóng bảo hiểm xã hội bắt buộc nghỉ khi vợ sinh, từ 01/07/2026:** 5 ngày làm việc (sinh thường, một con đầu); 7 ngày (phẫu thuật hoặc dưới 32 tuần); 10 ngày (**con thứ hai** hoặc sinh đôi); 14 ngày (sinh đôi phải phẫu thuật); từ sinh ba thêm 3 ngày mỗi con. Bắt đầu nghỉ trong 60 ngày sau sinh, nộp hồ sơ trong 45 ngày.
+- **Cha đang đóng bảo hiểm xã hội bắt buộc nghỉ khi vợ sinh, từ 01/07/2026:** 5 ngày làm việc (sinh thường, một con đầu); 7 ngày (phẫu thuật hoặc dưới 32 tuần); 10 ngày (**con thứ hai**, khi người vợ có một con đẻ còn sống, hoặc sinh đôi); 14 ngày (sinh đôi phải phẫu thuật); từ sinh ba thêm 3 ngày mỗi con. Bắt đầu nghỉ trong 60 ngày sau sinh, nộp hồ sơ trong 45 ngày.
 - **Mẹ:** 6 tháng với con đầu, 7 tháng với con thứ hai, nếu đủ điều kiện.
+
+*Nguồn: N93*

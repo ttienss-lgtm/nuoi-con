@@ -1,5 +1,11 @@
 # Nhật ký thay đổi
 
+## 2.1.0 – 22/12/2026
+- Thêm `NGUON.md`: 86 nguồn có tác giả, năm, link, hạng tin cậy, tình trạng đọc; công khai phần chưa đủ nguồn. Mỗi mục trong skill gắn mã nguồn.
+- Sửa theo nguồn: bé dưới 1 tuổi có vết bầm, sưng, rách ở đầu là cấp cứu (trước ghi dưới 3 tháng); bỏng; nuốt pin (mật ong chỉ trên 12 tháng, không vì thế mà đi trễ); dấu hiệu nặng của tay chân miệng, tiêu chảy, vàng da; trữ sữa mẹ; tè dầm khám từ 5 tuổi.
+- Bỏ các số không tìm được nguồn: nhiệt độ phòng, lượng sữa mỗi ngày, danh sách cây độc, thời gian đi học.
+- Thêm bản một tệp và câu lệnh cho AI khác; thẻ tuần ghi rõ số ngày tuổi; có phần dự phòng khi AI không mở được tệp.
+
 ## 2.0.3 – 22/12/2026
 - Thêm liên kết giới thiệu tác giả tientien.me.
 
